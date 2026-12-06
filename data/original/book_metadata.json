@@ -1,0 +1,42 @@
+{
+  "book_id": "SSEN_ELEM_6_2",
+  "book_title": "쎈 초등수학 6-2",
+  "publisher": "좋은책신사고",
+  "subject": "초등학교 수학",
+  "grade_semester": "6학년 2학기",
+  "scope": {
+    "mode": "partial_extract",
+    "extracted_pages": [
+      55,
+      56
+    ],
+    "extracted_page_ids": [
+      "PAGE_055",
+      "PAGE_056"
+    ],
+    "unit_id": "UNIT_002",
+    "unit_title": "2. 소수의 나눗셈",
+    "stage": "B 유형 뽀개기 (2)"
+  },
+  "source": {
+    "file_name": "쎈 초등수학 6-2.pdf",
+    "total_pages_in_pdf": 182,
+    "page_width": 209.9,
+    "page_height": 297.04,
+    "standard_paper": "A4 (210 x 297 mm)",
+    "unit": "mm",
+    "pdf_points": {
+      "width": 595.0,
+      "height": 842.0
+    },
+    "is_scanned": true,
+    "scan_dpi": 300,
+    "producer": "Created By SAMSUNG MFP (PDF - 300X300 dpi)",
+    "embedded_text_extractable": false,
+    "embedded_fonts_count": 0,
+    "extraction_method": "visual_inspection_and_coordinate_measurement",
+    "pdf_page_to_printed_page_offset": 0
+  },
+  "version": "1.0.0",
+  "generated_at": "2026-12-05T19:57:26"
+}

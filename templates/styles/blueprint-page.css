@@ -1,0 +1,423 @@
+/* ==========================================================================
+   TEXTBOOK BLUEPRINT — SSEN ELEM 6-2 (Pages 055-056) EXACT A4 RENDERER CSS
+   Measured from 300-DPI scans (210mm x 297mm)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;700&display=swap');
+
+.tb-page-sheet {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff;
+  color: #231f20;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-family: 'Noto Serif KR', Batang, Georgia, serif;
+  transform-origin: top left;
+}
+
+.tb-page-sheet * {
+  box-sizing: border-box;
+}
+
+/* Central Vertical Divider */
+.tb-divider {
+  position: absolute;
+  top: 24mm;
+  bottom: 18mm;
+  width: 0;
+  border-left: 0.6pt solid #b8bcba;
+}
+.tb-page-recto .tb-divider { left: 109.1mm; }
+.tb-page-verso .tb-divider { left: 111.8mm; }
+
+/* Top Answer Reference (Page 055 Recto) */
+.tb-answer-ref {
+  position: absolute;
+  top: 14.5mm;
+  right: 10.5mm;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 7.5pt;
+  color: #58595b;
+  letter-spacing: -0.02em;
+}
+
+/* Top Stage Header (Page 056 Verso) */
+.tb-stage-header {
+  position: absolute;
+  top: 7.5mm;
+  left: 19.5mm;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+.tb-stage-b-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 10.5mm;
+  height: 11.5mm;
+  background: linear-gradient(145deg, #e5f47a, #b8d843);
+  border: 1.2pt solid #58857f;
+  border-radius: 2mm;
+  color: #ffffff;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20pt;
+  font-weight: 800;
+  text-shadow: 0 1px 2px rgba(45, 80, 60, 0.5);
+  box-shadow: 1.5px 1.5px 0 #7ba863;
+}
+.tb-stage-title {
+  font-size: 13pt;
+  font-weight: 800;
+  color: #58857f;
+  letter-spacing: -0.04em;
+}
+
+/* Two Columns */
+.tb-col {
+  position: absolute;
+  top: 23mm;
+  bottom: 18mm;
+  display: flex;
+  flex-direction: column;
+}
+.tb-page-recto .tb-col-left  { left: 15.0mm; width: 90.0mm; justify-content: flex-start; gap: 28mm; }
+.tb-page-recto .tb-col-right { left: 113.5mm; width: 86.0mm; justify-content: flex-start; gap: 6mm; }
+.tb-page-verso .tb-col-left  { left: 16.5mm; width: 90.5mm; justify-content: flex-start; gap: 22mm; }
+.tb-page-verso .tb-col-right { left: 115.5mm; width: 86.5mm; justify-content: flex-start; gap: 6mm; }
+
+/* Problem Block */
+.tb-problem {
+  position: relative;
+}
+.tb-problem-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  margin-bottom: 1.6mm;
+}
+.tb-badge-diff {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4mm 1.5mm;
+  border-radius: 2mm;
+  color: #ffffff;
+  font-family: 'Barlow Condensed', 'Noto Sans KR', sans-serif;
+  font-size: 7.2pt;
+  font-weight: 800;
+  line-height: 1;
+}
+.tb-badge-b0 { background: #909380; }
+.tb-badge-bplus { background: #ba5d73; }
+.tb-problem-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15.5pt;
+  font-weight: 800;
+  color: #58857f;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.tb-badge-rep {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8mm;
+  margin-left: 1.5mm;
+  padding: 0.5mm 1.8mm;
+  border-radius: 1.2mm;
+  background: #f0896b;
+  color: #ffffff;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 7pt;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.tb-problem-body {
+  padding-left: 3.8mm;
+  font-size: 9.8pt;
+  line-height: 1.65;
+  text-align: justify;
+  word-break: keep-all;
+  color: #231f20;
+}
+.tb-problem-body strong {
+  font-weight: 700;
+}
+.tb-problem-body u {
+  text-underline-offset: 2px;
+  text-decoration-thickness: 0.8pt;
+}
+.tb-answer-slot {
+  margin-top: 3.5mm;
+  text-align: right;
+  font-family: 'Noto Sans KR', serif;
+  font-size: 10pt;
+  letter-spacing: 0.04em;
+  color: #231f20;
+}
+
+/* Table inside 208 */
+.tb-unit-table {
+  width: calc(100% - 3.8mm);
+  margin: 3.5mm 0 3.5mm 3.8mm;
+  border-collapse: collapse;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 8.6pt;
+  text-align: center;
+}
+.tb-unit-table th {
+  background: #bfdbfc;
+  border: 0.6pt solid #a9b4c0;
+  padding: 1.6mm 1mm;
+  font-weight: 700;
+  color: #231f20;
+}
+.tb-unit-table td {
+  background: #ffffff;
+  border: 0.6pt solid #a9b4c0;
+  padding: 1.6mm 1mm;
+  color: #231f20;
+}
+
+/* Email Card UI inside 208 */
+.tb-email-card {
+  width: 70mm;
+  margin: 2mm auto 0 auto;
+  border: 1pt solid #434c52;
+  border-radius: 1.2mm;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.tb-email-topbar {
+  background: #434c52;
+  color: #ffffff;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 8.5pt;
+  font-weight: 700;
+  padding: 1.5mm 2.5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tb-email-to {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 7.5pt;
+  color: #58595b;
+  padding: 1.2mm 2.5mm;
+  border-bottom: 0.5pt solid #d1d5db;
+}
+.tb-email-body {
+  padding: 2.2mm 2.8mm;
+  font-family: 'Gaegu', 'Noto Sans KR', sans-serif;
+  font-size: 9pt;
+  line-height: 1.65;
+  color: #231f20;
+}
+.tb-inline-blank {
+  display: inline-block;
+  width: 9.5mm;
+  height: 4.5mm;
+  border: 0.6pt solid #434c52;
+  vertical-align: middle;
+  margin: 0 0.8mm;
+  background: #ffffff;
+}
+.tb-email-footer {
+  padding: 1.5mm 2.5mm 2mm 2.5mm;
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+.tb-email-send-btn {
+  background: #5a7ab8;
+  color: #ffffff;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 7pt;
+  font-weight: 700;
+  padding: 0.8mm 2.2mm;
+  border-radius: 0.8mm;
+}
+
+/* Type Concept Box (유형 042, 유형 043) */
+.tb-concept-box {
+  border: 0.75pt solid #8e918f;
+  border-radius: 3mm;
+  overflow: hidden;
+  background: #ffffff;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+.tb-concept-header {
+  background: #eeeeec;
+  padding: 1.4mm 2.2mm;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5mm;
+}
+.tb-concept-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1.8mm;
+}
+.tb-type-pill {
+  background: #85c666;
+  color: #ffffff;
+  font-size: 8.2pt;
+  font-weight: 800;
+  padding: 0.6mm 1.8mm;
+  border-radius: 1.4mm;
+  white-space: nowrap;
+}
+.tb-type-title {
+  font-size: 9.8pt;
+  font-weight: 700;
+  color: #231f20;
+  letter-spacing: -0.02em;
+}
+.tb-type-ref {
+  font-size: 6.8pt;
+  color: #58595b;
+  text-align: right;
+  line-height: 1.2;
+}
+.tb-concept-body {
+  padding: 2.8mm 3.2mm 3.2mm 3.2mm;
+  font-size: 8.8pt;
+  line-height: 1.55;
+  color: #231f20;
+}
+.tb-method-row {
+  margin-top: 2mm;
+}
+.tb-method-pill {
+  display: inline-block;
+  background: #ae8dae;
+  color: #ffffff;
+  font-size: 7.2pt;
+  font-weight: 700;
+  padding: 0.4mm 1.8mm;
+  border-radius: 2mm;
+  margin-right: 1.2mm;
+}
+.tb-pink-num {
+  color: #ca83a9;
+  font-weight: 700;
+}
+.tb-calc-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3mm;
+  margin-top: 2mm;
+}
+
+/* Vertical Division Math Block */
+.tb-vdiv {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  font-family: 'Times New Roman', Georgia, serif;
+  font-size: 9.8pt;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+.tb-vdiv-q {
+  grid-column: 2;
+  text-align: right;
+  padding: 0 1.2mm 0.5mm 1.2mm;
+  letter-spacing: 0.08em;
+}
+.tb-vdiv-divisor {
+  text-align: right;
+  padding-right: 1mm;
+}
+.tb-vdiv-dividend {
+  border-top: 0.8pt solid #231f20;
+  border-left: 0.8pt solid #231f20;
+  border-top-left-radius: 2mm;
+  padding: 0.4mm 1.2mm;
+  text-align: right;
+  letter-spacing: 0.08em;
+}
+.tb-vdiv-step {
+  grid-column: 2;
+  text-align: right;
+  padding: 0.2mm 1.2mm;
+  letter-spacing: 0.08em;
+}
+.tb-vdiv-step.tb-underline {
+  border-bottom: 0.7pt solid #231f20;
+}
+
+/* Error Correction Workspace (Page 056 — 214, 215) */
+.tb-err-workspace {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2mm;
+  margin-top: 3mm;
+  padding-left: 3.8mm;
+}
+.tb-err-box {
+  flex: 1;
+  min-height: 30mm;
+  border: 0.7pt solid #7a7e80;
+  border-radius: 2.5mm;
+  padding: 2.5mm 3mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.tb-err-arrow {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #58857f;
+}
+.tb-err-labels {
+  margin-top: 2mm;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.6;
+  width: 100%;
+}
+
+/* Footers */
+.tb-footer {
+  position: absolute;
+  bottom: 7mm;
+  font-family: 'Noto Sans KR', sans-serif;
+  display: flex;
+  align-items: baseline;
+  gap: 3mm;
+}
+.tb-page-recto .tb-footer { right: 10.5mm; }
+.tb-page-verso .tb-footer { left: 20.5mm; }
+.tb-footer-unit {
+  font-size: 8pt;
+  color: #58595b;
+}
+.tb-footer-num {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12pt;
+  font-weight: 800;
+  color: #4d4e50;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .tb-print-area, .tb-print-area * { visibility: visible; }
+  .tb-print-area { position: absolute; left: 0; top: 0; }
+  .tb-page-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    page-break-after: always;
+    transform: none !important;
+  }
+}

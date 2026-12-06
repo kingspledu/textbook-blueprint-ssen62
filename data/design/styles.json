@@ -1,0 +1,86 @@
+{
+  "STYLE_ANSWER_REF": {
+    "font": "ui_sans",
+    "size_pt": 7.5,
+    "color": "#58595B",
+    "align": "right"
+  },
+  "STYLE_STAGE_HEADER": {
+    "font": "ui_sans",
+    "size_pt": 15.0,
+    "weight": 800,
+    "color": "#58857F",
+    "align": "left"
+  },
+  "STYLE_PROBLEM_NUM": {
+    "font": "problem_display",
+    "size_pt": 15.5,
+    "weight": 800,
+    "color": "#58857F",
+    "align": "left"
+  },
+  "STYLE_BODY_TEXT": {
+    "font": "body_serif",
+    "size_pt": 10.2,
+    "weight": 400,
+    "line_height": 1.65,
+    "color": "#231F20",
+    "align": "justify"
+  },
+  "STYLE_ANSWER_BRACKET": {
+    "font": "body_serif",
+    "size_pt": 10.2,
+    "color": "#231F20",
+    "align": "right"
+  },
+  "STYLE_TYPE_HEADER": {
+    "font": "ui_sans",
+    "size_pt": 10.5,
+    "weight": 700,
+    "bg": "#EEEEEC",
+    "badge_bg": "#85C666",
+    "color": "#231F20"
+  },
+  "STYLE_CONCEPT_BODY": {
+    "font": "ui_sans",
+    "size_pt": 9.2,
+    "line_height": 1.55,
+    "color": "#231F20"
+  },
+  "STYLE_CONCEPT_WORKED": {
+    "font": "ui_sans",
+    "size_pt": 9.0,
+    "line_height": 1.5,
+    "color": "#231F20"
+  },
+  "STYLE_CALC_BOX": {
+    "font": "math_serif",
+    "size_pt": 10.0,
+    "border": "0.7pt solid #7A7E80",
+    "radius_mm": 2.5
+  },
+  "STYLE_TABLE": {
+    "font": "ui_sans",
+    "size_pt": 9.0,
+    "header_bg": "#BFDBFC",
+    "border": "0.6pt solid #A9B4C0"
+  },
+  "STYLE_EMAIL_CARD": {
+    "font": "handwriting_ui",
+    "size_pt": 8.5,
+    "header_bg": "#434C52",
+    "border": "1pt solid #434C52"
+  },
+  "STYLE_FOOTER_UNIT": {
+    "font": "ui_sans",
+    "size_pt": 8.0,
+    "color": "#58595B",
+    "align": "right"
+  },
+  "STYLE_PAGE_NUM": {
+    "font": "problem_display",
+    "size_pt": 11.5,
+    "weight": 800,
+    "color": "#4D4E50"
+  }
+}

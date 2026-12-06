@@ -1,0 +1,34 @@
+{
+  "cross_page_links": [
+    {
+      "from": "PAGE_055:COMP_P055_TYPE_042",
+      "to": "PAGE_049:CONCEPT_2_5",
+      "relation": "concept_source_reference",
+      "label": "049쪽 2-5"
+    },
+    {
+      "from": "PAGE_055:COMP_P055_TYPE_042",
+      "to": "PAGE_056:COMP_P056_PROB_211..213",
+      "relation": "type_continuation",
+      "label": "유형 042 문항 연속"
+    },
+    {
+      "from": "PAGE_056:COMP_P056_TYPE_043",
+      "to": "PAGE_047:CONCEPT_2_3",
+      "relation": "concept_source_reference",
+      "label": "047쪽 2-3"
+    },
+    {
+      "from": "PAGE_056:COMP_P056_TYPE_043",
+      "to": "PAGE_049:CONCEPT_2_5",
+      "relation": "concept_source_reference",
+      "label": "049쪽 2-5"
+    },
+    {
+      "from": "PAGE_055:COMP_ANSWER_REF",
+      "to": "ANSWER_BOOK:P004_AND_P030",
+      "relation": "answer_key_link",
+      "label": "빠른 정답 04쪽, 자세한 풀이 30쪽"
+    }
+  ]
+}

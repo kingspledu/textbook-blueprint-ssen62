@@ -1,0 +1,93 @@
+{
+  "font_families": {
+    "body_serif": {
+      "role": "문제 본문",
+      "primary": "Noto Serif KR",
+      "reference_original": "신명조 / 산돌명조 계열",
+      "fallback": "Batang, Georgia, serif"
+    },
+    "ui_sans": {
+      "role": "유형 제목·개념 설명·표·푸터",
+      "primary": "Noto Sans KR",
+      "reference_original": "윤고딕 / 산돌고딕 계열",
+      "fallback": "Malgun Gothic, sans-serif"
+    },
+    "problem_display": {
+      "role": "문항 번호(207~215)",
+      "primary": "Barlow Condensed",
+      "reference_original": "DIN Condensed / Helvetica Condensed 계열",
+      "fallback": "Arial Narrow, sans-serif"
+    },
+    "math_serif": {
+      "role": "수식·세로셈·단위(cm, kg, km, L, m)",
+      "primary": "STIX Two Text",
+      "reference_original": "Times / Century Schoolbook Math 계열",
+      "fallback": "Times New Roman, serif"
+    },
+    "handwriting_ui": {
+      "role": "전자우편 본문(208번)",
+      "primary": "Gaegu",
+      "reference_original": "초등 손글씨체 계열",
+      "fallback": "Noto Sans KR, sans-serif"
+    }
+  },
+  "scale": {
+    "stage_header": {
+      "size_pt": 15.0,
+      "weight": 800,
+      "line_height": 1.2
+    },
+    "problem_number": {
+      "size_pt": 15.5,
+      "weight": 800,
+      "line_height": 1.0,
+      "letter_spacing": "-0.02em"
+    },
+    "type_title": {
+      "size_pt": 10.5,
+      "weight": 700,
+      "line_height": 1.2
+    },
+    "body_problem": {
+      "size_pt": 10.2,
+      "weight": 400,
+      "line_height": 1.65,
+      "letter_spacing": "-0.01em"
+    },
+    "body_emphasis": {
+      "size_pt": 10.2,
+      "weight": 700,
+      "line_height": 1.65
+    },
+    "concept_body": {
+      "size_pt": 9.2,
+      "weight": 400,
+      "line_height": 1.55
+    },
+    "badge_text": {
+      "size_pt": 7.5,
+      "weight": 700,
+      "line_height": 1.0
+    },
+    "table_cell": {
+      "size_pt": 9.0,
+      "weight": 500,
+      "line_height": 1.35
+    },
+    "answer_ref": {
+      "size_pt": 7.5,
+      "weight": 500,
+      "line_height": 1.2
+    },
+    "footer_unit": {
+      "size_pt": 8.0,
+      "weight": 500,
+      "line_height": 1.2
+    },
+    "footer_page_num": {
+      "size_pt": 11.5,
+      "weight": 800,
+      "line_height": 1.0
+    }
+  }
+}

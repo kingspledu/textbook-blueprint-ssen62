@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TextbookBlueprintComponent",
+  "type": "object",
+  "required": [
+    "component_type",
+    "name",
+    "fixed_properties",
+    "variable_slots"
+  ],
+  "properties": {
+    "component_type": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "fixed_properties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "variable_slots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

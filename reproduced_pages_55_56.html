@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>쎈 초등수학 6-2 — 55, 56쪽 동일 판본 재현</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;700&display=swap');
+
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12mm;
+      padding: 10mm 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        gap: 0;
+      }
+      .page {
+        box-shadow: none !important;
+        page-break-after: always;
+      }
+      .page:last-child {
+        page-break-after: auto;
+      }
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      color: #231f20;
+      box-shadow: 0 8px 32px rgba(15, 23, 42, 0.18);
+      overflow: hidden;
+      font-family: 'Noto Serif KR', 'Batang', Georgia, serif;
+    }
+
+    /* Central vertical divider */
+    .divider {
+      position: absolute;
+      top: 23.5mm;
+      bottom: 17.5mm;
+      border-left: 0.6pt solid #b8bcba;
+    }
+    .page-055 .divider { left: 109.1mm; }
+    .page-056 .divider { left: 111.8mm; }
+
+    /* Top answer ref (p.055) */
+    .answer-ref {
+      position: absolute;
+      top: 15.2mm;
+      right: 10.5mm;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 7.4pt;
+      font-weight: 500;
+      color: #58595b;
+      letter-spacing: -0.02em;
+    }
+
+    /* Top B Stage Header (p.056) */
+    .stage-header {
+      position: absolute;
+      top: 7.2mm;
+      left: 19.2mm;
+      display: flex;
+      align-items: center;
+      gap: 2.2mm;
+    }
+    .stage-title {
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 13.5pt;
+      font-weight: 800;
+      color: #58857f;
+      letter-spacing: -0.06em;
+      transform: scaleX(0.84);
+      transform-origin: left center;
+      margin-top: 2mm;
+    }
+
+    /* Problem block positioning */
+    .prob {
+      position: absolute;
+    }
+    .prob-hdr {
+      display: flex;
+      align-items: center;
+      gap: 1.1mm;
+      margin-bottom: 1.5mm;
+    }
+    .diff-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 5.2mm;
+      height: 3.7mm;
+      padding: 0 1.2mm;
+      border-radius: 1.8mm;
+      color: #ffffff;
+      font-family: 'Barlow Condensed', 'Noto Sans KR', sans-serif;
+      font-size: 7pt;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .diff-b0 { background: #909380; }
+    .diff-bp { background: #ba5d73; }
+
+    .prob-num {
+      font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+      font-size: 16.5pt;
+      font-weight: 800;
+      color: #58857f;
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+    }
+
+    /* Two-tone 대표 문제 badge */
+    .rep-badge {
+      display: inline-flex;
+      align-items: center;
+      margin-left: 1.6mm;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1;
+      border-radius: 1.2mm;
+      overflow: hidden;
+      border: 0.6pt solid #f0896b;
+    }
+    .rep-badge .rep-l {
+      background: #f0896b;
+      color: #ffffff;
+      padding: 0.6mm 1.3mm;
+    }
+    .rep-badge .rep-r {
+      background: #ffffff;
+      color: #231f20;
+      padding: 0.6mm 1.3mm;
+    }
+
+    .prob-body {
+      padding-left: 3.8mm;
+      font-size: 10pt;
+      line-height: 1.66;
+      text-align: justify;
+      word-break: keep-all;
+      color: #231f20;
+      letter-spacing: -0.015em;
+    }
+    .prob-body strong { font-weight: 700; }
+    .prob-body u { text-underline-offset: 2.2px; text-decoration-thickness: 0.75pt; }
+    .math-unit {
+      font-family: 'Times New Roman', Georgia, serif;
+      font-size: 10.3pt;
+    }
+    .inline-sq {
+      display: inline-block;
+      width: 3.3mm;
+      height: 3.3mm;
+      border: 0.7pt solid #231f20;
+      vertical-align: -0.4mm;
+      margin: 0 0.5mm;
+    }
+
+    .ans-slot {
+      margin-top: 3.5mm;
+      text-align: right;
+      font-family: 'Noto Serif KR', 'Batang', serif;
+      font-size: 10.2pt;
+      color: #231f20;
+    }
+    .ans-slot .br-space {
+      display: inline-block;
+      width: 32mm;
+    }
+    .ans-slot .br-pair {
+      display: inline-block;
+      width: 24mm;
+      text-align: center;
+    }
+
+    /* Problem 208 Table */
+    .unit-table {
+      width: 86mm;
+      margin: 3.6mm 0 3.6mm 3.6mm;
+      border-collapse: collapse;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 8.8pt;
+      text-align: center;
+    }
+    .unit-table th {
+      background: #bfdbfc;
+      border: 0.6pt solid #9db0c4;
+      padding: 1.7mm 1mm;
+      font-weight: 700;
+      color: #231f20;
+    }
+    .unit-table td {
+      background: #ffffff;
+      border: 0.6pt solid #9db0c4;
+      padding: 1.7mm 1mm;
+      font-weight: 500;
+      color: #231f20;
+    }
+
+    /* Problem 208 Email Window */
+    .email-win {
+      width: 71mm;
+      margin-left: 10.5mm;
+      border: 1.1pt solid #434c52;
+      border-radius: 1mm;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .email-bar {
+      background: #434c52;
+      color: #ffffff;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 9pt;
+      font-weight: 700;
+      padding: 1.6mm 2.8mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .email-bar .win-btns {
+      font-size: 8pt;
+      letter-spacing: 1.2mm;
+      font-weight: 400;
+      opacity: 0.9;
+    }
+    .email-addr {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 7.4pt;
+      color: #58595b;
+      padding: 1.3mm 2.8mm;
+      border-bottom: 0.5pt solid #d4d8dc;
+    }
+    .email-body {
+      padding: 2mm 2.5mm 2.2mm 2.5mm;
+      font-family: 'Gaegu', 'Noto Sans KR', sans-serif;
+      font-size: 8.4pt;
+      line-height: 1.65;
+      color: #231f20;
+      letter-spacing: -0.02em;
+    }
+    .email-blank {
+      display: inline-block;
+      width: 9mm;
+      height: 4.5mm;
+      border: 0.65pt solid #434c52;
+      vertical-align: middle;
+      margin: 0 0.5mm;
+      background: #ffffff;
+    }
+    .email-foot {
+      padding: 1.2mm 2.8mm 2.2mm 2.8mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .email-foot-left {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .email-send {
+      background: #5a7ab8;
+      color: #ffffff;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 6.5pt;
+      font-weight: 700;
+      padding: 0.7mm 2.1mm;
+      border-radius: 0.7mm;
+    }
+    .email-icons {
+      font-size: 6.8pt;
+      color: #7c848a;
+      letter-spacing: 0.8mm;
+    }
+
+    /* Concept Box (유형 042 & 유형 043) */
+    .concept-box {
+      position: absolute;
+      border: 0.75pt solid #8e918f;
+      border-radius: 3mm;
+      overflow: hidden;
+      background: #ffffff;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    }
+    .concept-hdr {
+      background: #eeeeec;
+      padding: 1.3mm 2.2mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5mm;
+    }
+    .concept-hdr-l {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .type-pill {
+      background: #85c666;
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.6mm 1.8mm;
+      border-radius: 1.4mm;
+      white-space: nowrap;
+      letter-spacing: -0.02em;
+    }
+    .type-pill .tnum {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10.5pt;
+      font-weight: 800;
+      margin-left: 0.6mm;
+    }
+    .type-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #231f20;
+      letter-spacing: -0.03em;
+    }
+    .type-ref {
+      font-size: 6.7pt;
+      font-weight: 500;
+      color: #4d4e50;
+      text-align: right;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .concept-body {
+      padding: 2.8mm 3.2mm 3.2mm 3.2mm;
+      font-size: 8.8pt;
+      line-height: 1.55;
+      color: #231f20;
+    }
+    .bullet-dot { color: #8c8f92; margin-right: 0.8mm; }
+    .pink { color: #ca83a9; font-weight: 700; }
+    .lav-circle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.1mm;
+      height: 4.1mm;
+      border-radius: 50%;
+      background: #d8c8df;
+      color: #231f20;
+      font-weight: 700;
+      font-size: 8.2pt;
+      line-height: 1;
+      vertical-align: middle;
+    }
+    .method-pill {
+      display: inline-block;
+      background: #ae8dae;
+      color: #ffffff;
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 0.35mm 1.7mm;
+      border-radius: 2mm;
+      margin-right: 1mm;
+      vertical-align: 0.2mm;
+    }
+    .arrow-gray { color: #7a7e80; font-size: 8.5pt; margin-right: 0.8mm; }
+
+    /* Vertical Division Math Layout */
+    .vdiv {
+      display: inline-grid;
+      grid-template-columns: auto auto;
+      font-family: 'Times New Roman', Georgia, serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      font-variant-numeric: tabular-nums;
+      color: #231f20;
+      position: relative;
+    }
+    .vdiv .q {
+      grid-column: 2;
+      text-align: right;
+      padding: 0 1.4mm 0.4mm 1.4mm;
+      letter-spacing: 0.14em;
+    }
+    .vdiv .dv {
+      text-align: right;
+      padding-right: 1.1mm;
+    }
+    .vdiv .dd {
+      border-top: 0.75pt solid #231f20;
+      border-left: 0.75pt solid #231f20;
+      border-top-left-radius: 2.2mm;
+      padding: 0.3mm 1.4mm;
+      text-align: right;
+      letter-spacing: 0.14em;
+    }
+    .vdiv .st {
+      grid-column: 2;
+      text-align: right;
+      padding: 0.2mm 1.4mm;
+      letter-spacing: 0.14em;
+    }
+    .vdiv .st.ul {
+      border-bottom: 0.65pt solid #231f20;
+    }
+
+    /* Brace Result Pair */
+    .brace-res {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.2mm;
+      font-size: 8.5pt;
+      line-height: 1.55;
+    }
+    .brace-lines {
+      border-left: 0.65pt solid #6c7073;
+      border-top: 0.65pt solid #6c7073;
+      border-bottom: 0.65pt solid #6c7073;
+      width: 1.8mm;
+      height: 8.5mm;
+    }
+
+    /* Error Correction Workspace (p.056 214, 215) */
+    .err-ws {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5mm;
+      margin-top: 3.5mm;
+      padding-left: 6mm;
+    }
+    .err-box {
+      width: 41.5mm;
+      border: 0.7pt solid #7a7e80;
+      border-radius: 2.5mm;
+      padding: 3.2mm 3mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+    }
+    .err-arrow {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11pt;
+      font-weight: 700;
+      color: #6b7280;
+    }
+    .err-sublabels {
+      margin-top: 2.5mm;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.65;
+      color: #231f20;
+    }
+
+    /* Footers */
+    .footer {
+      position: absolute;
+      bottom: 6.8mm;
+      display: flex;
+      align-items: baseline;
+      gap: 3.5mm;
+      font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    }
+    .page-055 .footer { right: 10.2mm; }
+    .page-056 .footer { left: 20.5mm; }
+    .footer-unit {
+      font-size: 8pt;
+      color: #58595b;
+      letter-spacing: -0.02em;
+    }
+    .footer-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12.2pt;
+      font-weight: 800;
+      color: #4d4e50;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ====================================================================== -->
+<!-- PAGE 055 (ODD / RECTO)                                                 -->
+<!-- ====================================================================== -->
+<section class="page page-055">
+  <div class="answer-ref">↪ 빠른 정답 04쪽, 자세한 풀이 30쪽</div>
+  <div class="divider"></div>
+
+  <!-- LEFT COLUMN: 207 -->
+  <div class="prob" style="left:14.8mm; top:23.0mm; width:89.5mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">207</span>
+    </div>
+    <div class="prob-body">
+      번개가 친 곳에서 <span class="math-unit">17 km</span> 떨어진 곳에서는 번개가 친 지 약 1분 뒤에 천둥소리를 들을 수 있습니다. 번개가 친 곳에서 <span class="math-unit">12 km</span> 떨어진 곳에서는 <strong>번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지</strong> 반올림하여 소수 둘째 자리까지 나타내시오. (단, 온도는 일정합니다.)
+    </div>
+    <div class="ans-slot">약 [<span class="br-space"></span>]</div>
+  </div>
+
+  <!-- LEFT COLUMN: 208 -->
+  <div class="prob" style="left:14.5mm; top:114.5mm; width:89.8mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-bp">B+</span>
+      <span class="prob-num">208</span>
+    </div>
+    <div class="prob-body">
+      다음은 단위 사이의 관계를 나타낸 표입니다. 종훈이의 키는 <span class="math-unit">145 cm</span>, 몸무게는 <span class="math-unit">37 kg</span>, 집에서 학교까지의 거리는 <span class="math-unit">1.86 km</span>일 때 <span class="inline-sq"></span> 안에 알맞은 수를 써넣어 민영이에게 보낼 <strong>전자우편을 완성하시오.</strong> (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)
+    </div>
+
+    <table class="unit-table">
+      <thead>
+        <tr>
+          <th>1 피트(ft)</th>
+          <th>1 파운드(lb)</th>
+          <th>1 마일(mi)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>약 30.48 cm</td>
+          <td>약 0.453 kg</td>
+          <td>약 1.61 km</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="email-win">
+      <div class="email-bar">
+        <span>전자우편</span>
+        <span class="win-btns">_ ⤢ ×</span>
+      </div>
+      <div class="email-addr">minyoung@email.com</div>
+      <div class="email-body">
+        <div>민영아, 안녕, 나 종훈이야,</div>
+        <div>나는 그동안 많이 자라서 키는 약 <span class="email-blank"></span> 피트(ft),</div>
+        <div>몸무게는 약 <span class="email-blank"></span> 파운드(lb)가 되었어.</div>
+        <div>집에서 학교까지의 거리는 약 <span class="email-blank"></span> 마일(mi)이라</div>
+        <div>버스를 타고 다녀.</div>
+        <div>너는 어떻게 지내니?</div>
+      </div>
+      <div class="email-foot">
+        <div class="email-foot-left">
+          <span class="email-send">보내기</span>
+          <span class="email-icons">A 📎 🔗 😊 ▲ 🖼 🔒</span>
+        </div>
+        <div class="email-icons">🗑 ⋮</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN: 유형 042 -->
+  <div class="concept-box" style="left:114.0mm; top:24.0mm; width:85.5mm;">
+    <div class="concept-hdr">
+      <div class="concept-hdr-l">
+        <span class="type-pill">유형<span class="tnum">042</span></span>
+        <span class="type-title">나누어 주고 남는 양 알아보기</span>
+      </div>
+      <div class="type-ref">049쪽 2-5</div>
+    </div>
+    <div class="concept-body">
+      <div><span class="bullet-dot">•</span>양파 <span class="pink">10.4 kg</span>을 한 상자에 <span class="pink">2 kg</span>씩 나누어 담을 때 담을 수 있는 상자는 몇 상자이고, 남는 양파의 무게는 몇 kg인지 각각 구하기</div>
+
+      <!-- 방법 1 -->
+      <div style="margin-top:1.6mm;">
+        <div><span class="arrow-gray">➜</span><span class="method-pill">방법 1</span> 뺄셈식으로 나타내어 구하기</div>
+        <div style="text-align:center; margin-top:0.8mm; font-family:'Times New Roman',serif; font-size:10pt; letter-spacing:0.02em;">
+          <span class="pink">10.4</span> − <span class="pink">2</span> − <span class="pink">2</span> − <span class="pink">2</span> − <span class="pink">2</span> − <span class="pink">2</span> = <span class="pink">0.4</span>
+          <svg viewBox="0 0 180 18" style="display:block; width:46mm; height:4.6mm; margin:0 auto;">
+            <path d="M 38 1 L 38 9 L 136 9 L 136 1" fill="none" stroke="#8c7a96" stroke-width="0.9"/>
+            <rect x="75" y="3" width="24" height="12" rx="6" fill="#d8c8df"/>
+            <text x="87" y="12" text-anchor="middle" font-size="8.5" font-family="Noto Sans KR, sans-serif" font-weight="700" fill="#231f20">5번</text>
+          </svg>
+        </div>
+        <div style="padding-left:14mm; margin-top:0.4mm;">
+          <div class="brace-res">
+            <span>→</span>
+            <div class="brace-lines"></div>
+            <div>
+              <div>상자 수: <span class="lav-circle">5</span>상자</div>
+              <div>남는 양파의 무게: <span class="pink">0.4</span> kg</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 방법 2 -->
+      <div style="margin-top:1.8mm;">
+        <div style="padding-left:4mm;"><span class="method-pill">방법 2</span> 세로로 나타내어 구하기</div>
+        <div style="display:flex; align-items:center; justify-content:center; gap:3.5mm; margin-top:1.2mm;">
+          <div class="vdiv" style="padding-right:1mm;">
+            <div class="q" style="padding-right:4.6mm;"><span class="lav-circle">5</span></div>
+            <div class="dv">2</div>
+            <div class="dd"><span class="pink">10.4</span></div>
+            <div class="st ul" style="padding-right:4.8mm;">10</div>
+            <div class="st"><span class="pink">0.4</span></div>
+            <!-- Red decimal vertical guide line aligned right on the dot -->
+            <div style="position:absolute; right:4.85mm; top:6.2mm; height:11.6mm; border-left:0.8pt solid #d9536f;"></div>
+          </div>
+          <div class="brace-res">
+            <span>→</span>
+            <div class="brace-lines"></div>
+            <div>
+              <div>상자 수: <span class="lav-circle">5</span>상자</div>
+              <div>남는 양파의 무게: <span class="pink">0.4</span> kg</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN: 209 대표 문제 -->
+  <div class="prob" style="left:110.2mm; top:112.5mm; width:89.3mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">209</span>
+      <span class="rep-badge"><span class="rep-l">대표</span><span class="rep-r">문제</span></span>
+    </div>
+    <div class="prob-body">
+      리본 <span class="math-unit">8 cm</span>로 정사각형 한 개를 만들 수 있습니다. 리본 <span class="math-unit">43.4 cm</span>로 똑같은 크기의 <strong>정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 <span class="math-unit">cm</span></strong>인지 각각 구하시오.
+    </div>
+    <div class="ans-slot">[<span class="br-pair"></span>,<span class="br-pair"></span>]</div>
+  </div>
+
+  <!-- RIGHT COLUMN: 210 -->
+  <div class="prob" style="left:110.2mm; top:201.0mm; width:89.3mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">210</span>
+    </div>
+    <div class="prob-body">
+      비료 <span class="math-unit">69.3 kg</span>을 한 봉지에 <span class="math-unit">2.2 kg</span>씩 나누어 담으려고 합니다. <strong>남는 비료의 양은 몇 <span class="math-unit">kg</span>입니까?</strong>
+    </div>
+    <div class="ans-slot">[<span class="br-space"></span>]</div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span class="footer-unit">2. 소수의 나눗셈</span>
+    <span class="footer-num">055</span>
+  </div>
+</section>
+
+
+<!-- ====================================================================== -->
+<!-- PAGE 056 (EVEN / VERSO)                                                -->
+<!-- ====================================================================== -->
+<section class="page page-056">
+  <!-- TOP STAGE HEADER -->
+  <div class="stage-header">
+    <svg viewBox="0 0 46 46" style="width:11.2mm; height:11.2mm;">
+      <defs>
+        <linearGradient id="bGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e4f279"/>
+          <stop offset="100%" stop-color="#c3dc4b"/>
+        </linearGradient>
+      </defs>
+      <!-- 3D shadow -->
+      <path d="M8 7 H27 C34 7 38 11 38 16 C38 20 35 22 32 23 C37 24 40 28 40 33 C40 39 35 43 27 43 H8 Z" fill="#8ca35b" transform="translate(2,2)"/>
+      <!-- Main B -->
+      <path d="M8 7 H27 C34 7 38 11 38 16 C38 20 35 22 32 23 C37 24 40 28 40 33 C40 39 35 43 27 43 H8 Z" fill="url(#bGrad)" stroke="#58857f" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Inner counters -->
+      <path d="M16 14 H24 C27 14 29 15.5 29 18 C29 20.5 27 21.5 24 21.5 H16 Z" fill="#ffffff" stroke="#58857f" stroke-width="1.8"/>
+      <path d="M16 27.5 H25 C28.5 27.5 30.5 29.2 30.5 32 C30.5 34.8 28.5 36.2 25 36.2 H16 Z" fill="#ffffff" stroke="#58857f" stroke-width="1.8"/>
+    </svg>
+    <div class="stage-title">유형 뽀개기 (2)</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- LEFT COLUMN: 211 -->
+  <div class="prob" style="left:16.5mm; top:24.0mm; width:90.0mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">211</span>
+    </div>
+    <div class="prob-body">
+      들이가 <span class="math-unit">52.5 L</span>인 빈 수조에 들이가 <span class="math-unit">2.4 L</span>인 주전자로 물을 채우려고 합니다. 수조에 물을 가득 채우려면 주전자로 <strong>물을 적어도 몇 번 부어야</strong> 합니까?
+    </div>
+    <div class="ans-slot">[<span class="br-space"></span>]</div>
+  </div>
+
+  <!-- LEFT COLUMN: 212 -->
+  <div class="prob" style="left:16.5mm; top:107.5mm; width:90.0mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-bp">B+</span>
+      <span class="prob-num">212</span>
+    </div>
+    <div class="prob-body">
+      어느 자선 단체에서 쌀 <span class="math-unit">138.6 kg</span>을 한 가구당 <span class="math-unit">7 kg</span>씩 나누어 주려고 합니다. 이 쌀을 남김없이 나누어 주려면 쌀은 <strong>적어도 몇 <span class="math-unit">kg</span> 더 필요한</strong>지 구하시오.
+    </div>
+    <div class="ans-slot">[<span class="br-space"></span>]</div>
+  </div>
+
+  <!-- LEFT COLUMN: 213 -->
+  <div class="prob" style="left:16.5mm; top:191.0mm; width:90.0mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-bp">B+</span>
+      <span class="prob-num">213</span>
+    </div>
+    <div class="prob-body">
+      색 테이프를 한 명에게 <span class="math-unit">5 m</span>씩 나누어 주면 7명에게 나누어 주고 <span class="math-unit">3.1 m</span>가 남습니다. 이 색 테이프와 길이가 같은 털실을 한 명에게 <span class="math-unit">5.6 m</span>씩 나누어 주려고 합니다. <strong>털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 <span class="math-unit">m</span></strong>인지 각각 구하시오.
+    </div>
+    <div class="ans-slot">[<span class="br-pair"></span>,<span class="br-pair"></span>]</div>
+  </div>
+
+  <!-- RIGHT COLUMN: 유형 043 -->
+  <div class="concept-box" style="left:116.0mm; top:25.0mm; width:86.0mm;">
+    <div class="concept-hdr">
+      <div class="concept-hdr-l">
+        <span class="type-pill">유형<span class="tnum">043</span></span>
+        <span class="type-title">잘못된 계산</span>
+      </div>
+      <div class="type-ref">047쪽 2-3<br>049쪽 2-5</div>
+    </div>
+    <div class="concept-body">
+      <div style="display:flex; gap:2.5mm; align-items:flex-start;">
+        <div style="flex:1;">
+          <div><span class="bullet-dot">•</span>48 ÷ 3.2의 계산에서 <u>잘못된 곳</u>을 찾아 바르게 계산하기</div>
+          <div style="margin-top:3.2mm; display:flex; gap:1mm;">
+            <span class="arrow-gray">➜</span>
+            <span>몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다.</span>
+          </div>
+          <div style="margin-top:2.2mm; padding-left:4mm; font-size:8.4pt; color:#333;">[바른 계산]</div>
+          <div style="padding-left:18mm; margin-top:0.6mm;">
+            <div class="vdiv" style="font-size:9.6pt;">
+              <div class="q">15</div>
+              <div class="dv">3.2</div>
+              <div class="dd">48&nbsp;&nbsp;</div>
+              <div class="st ul">32&nbsp;&nbsp;</div>
+              <div class="st">160</div>
+              <div class="st ul">160</div>
+              <div class="st">0</div>
+            </div>
+          </div>
+        </div>
+        <!-- Wrong calculation sub-box -->
+        <div style="width:24mm; border:0.7pt solid #7a7e80; border-radius:2mm; padding:2.5mm 2mm; display:flex; justify-content:center; margin-top:0.5mm;">
+          <div class="vdiv" style="font-size:9.6pt;">
+            <div class="q">1.5</div>
+            <div class="dv">3.2</div>
+            <div class="dd">48&nbsp;&nbsp;</div>
+            <div class="st ul">32&nbsp;&nbsp;</div>
+            <div class="st">160</div>
+            <div class="st ul">160</div>
+            <div class="st">0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN: 214 대표 문제 -->
+  <div class="prob" style="left:112.2mm; top:101.5mm; width:89.8mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">214</span>
+      <span class="rep-badge"><span class="rep-l">대표</span><span class="rep-r">문제</span></span>
+    </div>
+    <div class="prob-body">
+      계산이 <u>잘못된 곳</u>을 찾아 <strong>바르게 계산</strong>해 보시오.
+    </div>
+    <div class="err-ws">
+      <div>
+        <div class="vdiv" style="font-size:10.8pt;">
+          <div class="q">2.4</div>
+          <div class="dv">8.5</div>
+          <div class="dd">204</div>
+          <div class="st ul">170</div>
+          <div class="st">340</div>
+          <div class="st ul">340</div>
+          <div class="st">0</div>
+        </div>
+      </div>
+      <div class="err-arrow">→</div>
+      <div class="err-box" style="height:36mm; justify-content:flex-start; padding-top:5mm;">
+        <div class="vdiv" style="font-size:10.8pt;">
+          <div class="q"></div>
+          <div class="dv">8.5</div>
+          <div class="dd">204</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN: 215 -->
+  <div class="prob" style="left:112.2mm; top:171.0mm; width:89.8mm;">
+    <div class="prob-hdr">
+      <span class="diff-badge diff-b0">B0</span>
+      <span class="prob-num">215</span>
+    </div>
+    <div class="prob-body">
+      귤 <span class="math-unit">25.2 kg</span>을 한 상자에 <span class="math-unit">6 kg</span>씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 귤의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 <u>잘못된 곳</u>을 찾아 <strong>바르게 계산</strong>해 보시오.
+    </div>
+    <div class="err-ws" style="align-items:flex-end; margin-top:4mm;">
+      <div style="text-align:center;">
+        <div class="vdiv" style="font-size:10.6pt;">
+          <div class="q">4.2</div>
+          <div class="dv">6</div>
+          <div class="dd">25.2</div>
+          <div class="st ul">24&nbsp;&nbsp;</div>
+          <div class="st">12</div>
+          <div class="st ul">12</div>
+          <div class="st">0</div>
+        </div>
+        <div class="err-sublabels" style="text-align:left; margin-top:3mm;">
+          <div>상자 수: 4상자</div>
+          <div>남는 귤의 무게:</div>
+          <div style="text-align:right; padding-right:1mm;">0.2 kg</div>
+        </div>
+      </div>
+      <div class="err-arrow" style="margin-bottom:20mm;">→</div>
+      <div class="err-box" style="width:45mm; height:56mm; padding:4.5mm 3.2mm 3.5mm 3.2mm;">
+        <div class="vdiv" style="font-size:10.6pt;">
+          <div class="q"></div>
+          <div class="dv">6</div>
+          <div class="dd">25.2</div>
+        </div>
+        <div class="err-sublabels" style="width:100%; text-align:left;">
+          <div style="display:flex; justify-content:space-between;"><span>상자 수 [</span><span>]</span></div>
+          <div>남는 귤의 무게</div>
+          <div style="display:flex; justify-content:space-between; padding-left:14mm;"><span>[</span><span>]</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span class="footer-num">056</span>
+  </div>
+</section>
+
+</body>
+</html>

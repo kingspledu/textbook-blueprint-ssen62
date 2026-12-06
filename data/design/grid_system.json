@@ -1,0 +1,48 @@
+{
+  "page_format": "A4",
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "columns": 2,
+  "column_gap_mm": 8.5,
+  "vertical_rule": {
+    "width_pt": 0.6,
+    "color": "#B8BCBA",
+    "top_mm": 24.0,
+    "bottom_mm": 278.0
+  },
+  "odd_page_recto": {
+    "left_margin_mm": 15.0,
+    "right_margin_mm": 10.5,
+    "divider_x_mm": 109.1,
+    "col1_width_mm": 90.0,
+    "col2_width_mm": 86.0
+  },
+  "even_page_verso": {
+    "left_margin_mm": 16.5,
+    "right_margin_mm": 8.0,
+    "divider_x_mm": 111.8,
+    "col1_width_mm": 90.5,
+    "col2_width_mm": 86.5
+  },
+  "problem_vertical_rhythm_mm": {
+    "page_055_left": [
+      23.0,
+      114.5
+    ],
+    "page_055_right": [
+      24.0,
+      109.5,
+      201.0
+    ],
+    "page_056_left": [
+      24.0,
+      107.5,
+      191.0
+    ],
+    "page_056_right": [
+      25.0,
+      101.5,
+      171.0
+    ]
+  }
+}

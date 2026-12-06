@@ -1,0 +1,65 @@
+{
+  "unit_id": "UNIT_002",
+  "unit_number": 2,
+  "unit_title": "2. 소수의 나눗셈",
+  "stage": "B 유형 뽀개기 (2)",
+  "extracted_page_ids": [
+    "PAGE_055",
+    "PAGE_056"
+  ],
+  "learning_objectives": [
+    "소수의 나눗셈에서 몫을 반올림하여 소수 첫째·둘째 자리까지 나타낼 수 있다.",
+    "실생활 단위 환산(ft, lb, mi)에 소수의 나눗셈과 반올림을 적용할 수 있다.",
+    "나누어 주고 남는 양을 뺄셈식과 세로셈(소수점 위치 보존)으로 구할 수 있다.",
+    "올림·부족분·복합 조건이 결합된 나눗셈 문장제를 해결할 수 있다.",
+    "소수의 나눗셈 세로 계산에서 소수점·나머지 오류를 찾아 바르게 고칠 수 있다."
+  ],
+  "types_covered": [
+    {
+      "type_code": "041 (계속)",
+      "title": "몫을 반올림하여 나타내기 (응용)",
+      "problems": [
+        207,
+        208
+      ],
+      "pages": [
+        55
+      ]
+    },
+    {
+      "type_code": "042",
+      "title": "나누어 주고 남는 양 알아보기",
+      "problems": [
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "pages": [
+        55,
+        56
+      ]
+    },
+    {
+      "type_code": "043",
+      "title": "잘못된 계산",
+      "problems": [
+        214,
+        215
+      ],
+      "pages": [
+        56
+      ]
+    }
+  ],
+  "problem_count": 9,
+  "difficulty_distribution": {
+    "B0": 6,
+    "B+": 3
+  },
+  "representative_problems": [
+    209,
+    214
+  ]
+}

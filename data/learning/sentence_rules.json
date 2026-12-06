@@ -1,0 +1,22 @@
+{
+  "problem_statement_style": {
+    "register": "격식체(~습니다 / ~시오 / ~입니까? / ~해 보시오.)",
+    "emphasis_rule": "최종적으로 구해야 하는 핵심 질문 구절만 굵게(Bold) 강조한다.",
+    "underline_rule": "오류 찾기 문항에서는 '잘못된 곳'에 밑줄을 적용한다.",
+    "condition_parenthesis": "반올림 조건이나 물리적 가정은 문장 끝에 '(단, ~.)' 형식으로 명시한다.",
+    "character_length_bounds": {
+      "short_problem": {
+        "min_chars": 40,
+        "max_chars": 95
+      },
+      "medium_problem": {
+        "min_chars": 95,
+        "max_chars": 165
+      },
+      "error_fix_prompt": {
+        "min_chars": 20,
+        "max_chars": 115
+      }
+    }
+  }
+}

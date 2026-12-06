@@ -1,0 +1,126 @@
+{
+  "components": [
+    {
+      "component_type": "stage_header_badge",
+      "name": "B단계 유형 뽀개기 헤더",
+      "fixed_properties": [
+        "3D 라임그린 B 아이콘",
+        "유형 뽀개기 (회차) 텍스트",
+        "짝수쪽 좌측 상단 고정"
+      ],
+      "variable_slots": [
+        "stage_letter",
+        "stage_title",
+        "part_number"
+      ],
+      "occurrences": [
+        "PAGE_056"
+      ]
+    },
+    {
+      "component_type": "answer_reference_bar",
+      "name": "빠른 정답 / 자세한 풀이 참조 바",
+      "fixed_properties": [
+        "홀수쪽 우측 상단 우정렬",
+        "화살표 아이콘 + 빠른 정답/자세한 풀이 쪽수"
+      ],
+      "variable_slots": [
+        "quick_answer_page",
+        "detailed_solution_page"
+      ],
+      "occurrences": [
+        "PAGE_055"
+      ]
+    },
+    {
+      "component_type": "type_concept_box",
+      "name": "유형 핵심 개념 박스",
+      "fixed_properties": [
+        "둥근 모서리 테두리(3mm)",
+        "상단 연회색 헤더 바(#EEEEEC)",
+        "연두색 유형 번호 배지(#85C666)",
+        "우측 단원 개념 교차 참조",
+        "불릿 예시 + 단계별 풀이"
+      ],
+      "variable_slots": [
+        "type_code",
+        "type_title",
+        "cross_refs",
+        "example_prompt",
+        "worked_methods"
+      ],
+      "occurrences": [
+        "PAGE_055 (유형 042)",
+        "PAGE_056 (유형 043)"
+      ]
+    },
+    {
+      "component_type": "problem_item",
+      "name": "표준 문항 블록",
+      "fixed_properties": [
+        "난이도 배지(B0 #909380 또는 B+ #BA5D73)",
+        "청록색 3자리 문항 번호(#58857F)",
+        "선택적 대표 문제 배지(#F0896B)",
+        "명조체 문제 본문(핵심 질문 볼드)",
+        "우측 정렬 대괄호 답안 슬롯([   ])"
+      ],
+      "variable_slots": [
+        "difficulty",
+        "problem_number",
+        "is_representative",
+        "statement",
+        "emphasis_spans",
+        "answer_slot_type",
+        "expected_answer"
+      ],
+      "occurrences": [
+        "207",
+        "208",
+        "209",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215"
+      ]
+    },
+    {
+      "component_type": "data_table_and_email_card",
+      "name": "단위 환산표 + 전자우편 빈칸 채우기 카드",
+      "fixed_properties": [
+        "하늘색 헤더 3열 표(#BFDBFC)",
+        "다크그레이 타이틀바 전자우편 UI 프레임(#434C52)",
+        "본문 내 사각형 빈칸(□) 3개",
+        "하단 보내기 버튼"
+      ],
+      "variable_slots": [
+        "table_headers",
+        "table_values",
+        "recipient_email",
+        "email_lines_with_blanks"
+      ],
+      "occurrences": [
+        "PAGE_055 (208번)"
+      ]
+    },
+    {
+      "component_type": "error_correction_workspace",
+      "name": "잘못된 세로셈 수정 워크스페이스",
+      "fixed_properties": [
+        "좌측 잘못된 세로셈",
+        "중앙 오른쪽 화살표(→)",
+        "우측 둥근 테두리 바른 계산 박스(나눗셈 식 제시 + 풀이 공백)",
+        "선택적 답안 라벨 슬롯"
+      ],
+      "variable_slots": [
+        "wrong_division",
+        "prompt_division",
+        "answer_labels"
+      ],
+      "occurrences": [
+        "PAGE_056 (214번, 215번)"
+      ]
+    }
+  ]
+}

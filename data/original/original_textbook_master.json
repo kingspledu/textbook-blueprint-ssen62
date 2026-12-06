@@ -1,0 +1,1305 @@
+{
+  "book_id": "SSEN_ELEM_6_2",
+  "book_title": "쎈 초등수학 6-2",
+  "version": "1.0.0",
+  "source": {
+    "file_name": "쎈 초등수학 6-2.pdf",
+    "total_pages_in_pdf": 182,
+    "page_width": 209.9,
+    "page_height": 297.04,
+    "standard_paper": "A4 (210 x 297 mm)",
+    "unit": "mm",
+    "pdf_points": {
+      "width": 595.0,
+      "height": 842.0
+    },
+    "is_scanned": true,
+    "scan_dpi": 300,
+    "producer": "Created By SAMSUNG MFP (PDF - 300X300 dpi)",
+    "embedded_text_extractable": false,
+    "embedded_fonts_count": 0,
+    "extraction_method": "visual_inspection_and_coordinate_measurement",
+    "pdf_page_to_printed_page_offset": 0
+  },
+  "scope": {
+    "mode": "partial_extract",
+    "extracted_pages": [
+      55,
+      56
+    ],
+    "extracted_page_ids": [
+      "PAGE_055",
+      "PAGE_056"
+    ],
+    "unit_id": "UNIT_002",
+    "unit_title": "2. 소수의 나눗셈",
+    "stage": "B 유형 뽀개기 (2)"
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "printed_page_number": "055",
+      "pdf_page_number": 55,
+      "page_side": "odd_recto",
+      "unit_id": "UNIT_002",
+      "unit_title": "2. 소수의 나눗셈",
+      "section_stage": "B 유형 뽀개기 (2)",
+      "page_type": "b_stage_type_practice_recto",
+      "template_id": "TPL_B_STAGE_2COL_RECTO",
+      "educational_purpose": "소수의 나눗셈의 몫을 반올림하여 나타내기(유형 041 응용) 및 나누어 주고 남는 양 알아보기(유형 042 개념·대표·기본 문제) 학습",
+      "dimensions": {
+        "width": 210.0,
+        "height": 297.0,
+        "unit": "mm"
+      },
+      "assets": [
+        {
+          "asset_id": "ASSET_P055_ORIG",
+          "page_number": 55,
+          "file_name": "pdf_page_055.png",
+          "file_path": "assets/original_pages/pdf_page_055.png",
+          "size_px": {
+            "width": 1653,
+            "height": 2339
+          },
+          "asset_type": "original_page_scan",
+          "component_id": "PAGE_CANVAS"
+        },
+        {
+          "asset_id": "ASSET_P055_TABLE",
+          "page_number": 55,
+          "file_name": "p055_unit_table.png",
+          "file_path": "assets/images/p055_unit_table.png",
+          "size_px": {
+            "width": 693,
+            "height": 134
+          },
+          "position": {
+            "x": 17.0,
+            "y": 162.5,
+            "width": 88.0,
+            "height": 15.5,
+            "unit": "mm"
+          },
+          "asset_type": "data_table_image",
+          "component_id": "COMP_P055_208_TABLE"
+        },
+        {
+          "asset_id": "ASSET_P055_EMAIL",
+          "page_number": 55,
+          "file_name": "p055_email_ui.png",
+          "file_path": "assets/images/p055_email_ui.png",
+          "size_px": {
+            "width": 583,
+            "height": 480
+          },
+          "position": {
+            "x": 25.0,
+            "y": 182.0,
+            "width": 71.0,
+            "height": 58.0,
+            "unit": "mm"
+          },
+          "asset_type": "ui_illustration",
+          "component_id": "COMP_P055_208_EMAIL"
+        }
+      ],
+      "reading_order": [
+        "P055_BLK_001",
+        "P055_BLK_002",
+        "P055_BLK_003",
+        "P055_BLK_004",
+        "P055_BLK_005",
+        "P055_BLK_006",
+        "P055_BLK_007",
+        "P055_BLK_008",
+        "P055_BLK_009",
+        "P055_BLK_010",
+        "P055_BLK_011",
+        "P055_BLK_012",
+        "P055_BLK_013",
+        "P055_BLK_014",
+        "P055_BLK_015",
+        "P055_BLK_016",
+        "P055_BLK_017",
+        "P055_BLK_018",
+        "P055_BLK_019",
+        "P055_BLK_020"
+      ],
+      "text_blocks": [
+        {
+          "block_id": "P055_BLK_001",
+          "section_id": "SEC_HEADER",
+          "component_id": "COMP_ANSWER_REF",
+          "component_type": "answer_reference_bar",
+          "content_type": "metadata_reference",
+          "slot_id": "SLOT_P055_TOP_REF",
+          "column": "right",
+          "original_text": "↪ 빠른 정답 04쪽, 자세한 풀이 30쪽",
+          "normalized_text": "빠른 정답 04쪽, 자세한 풀이 30쪽",
+          "position": {
+            "x": 159.5,
+            "y": 15.6,
+            "width": 40.0,
+            "height": 4.2,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_REF",
+          "ocr_confidence": 0.99,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_002",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_PROB_207",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P055_PROB1_HDR",
+          "column": "left",
+          "original_text": "B0 207",
+          "normalized_text": "B0 207",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 207,
+            "is_representative": false
+          },
+          "position": {
+            "x": 14.8,
+            "y": 23.0,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_003",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_PROB_207",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P055_PROB1_BODY",
+          "column": "left",
+          "original_text": "번개가 친 곳에서 17 km 떨어진 곳에서는 번개가 친 지 약 1분 뒤에 천둥소리를 들을 수 있습니다. 번개가 친 곳에서 12 km 떨어진 곳에서는 번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지 반올림하여 소수 둘째 자리까지 나타내시오. (단, 온도는 일정합니다.)",
+          "normalized_text": "번개가 친 곳에서 17 km 떨어진 곳에서는 번개가 친 지 약 1분 뒤에 천둥소리를 들을 수 있습니다. 번개가 친 곳에서 12 km 떨어진 곳에서는 번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지 반올림하여 소수 둘째 자리까지 나타내시오. (단, 온도는 일정합니다.)",
+          "emphasis_spans": [
+            "번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지"
+          ],
+          "position": {
+            "x": 18.5,
+            "y": 30.0,
+            "width": 86.0,
+            "height": 38.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_004",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_PROB_207",
+          "component_type": "answer_bracket",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P055_PROB1_ANS",
+          "column": "left",
+          "original_text": "약 [               ]",
+          "normalized_text": "약 [ ]",
+          "expected_answer": "0.71분",
+          "position": {
+            "x": 63.0,
+            "y": 71.0,
+            "width": 41.5,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_005",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_PROB_208",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P055_PROB2_HDR",
+          "column": "left",
+          "original_text": "B+ 208",
+          "normalized_text": "B+ 208",
+          "metadata": {
+            "difficulty": "B+",
+            "problem_number": 208,
+            "is_representative": false
+          },
+          "position": {
+            "x": 14.5,
+            "y": 114.5,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_006",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_PROB_208",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P055_PROB2_BODY",
+          "column": "left",
+          "original_text": "다음은 단위 사이의 관계를 나타낸 표입니다. 종훈이의 키는 145 cm, 몸무게는 37 kg, 집에서 학교까지의 거리는 1.86 km일 때 □ 안에 알맞은 수를 써넣어 민영이에게 보낼 전자우편을 완성하시오. (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)",
+          "normalized_text": "다음은 단위 사이의 관계를 나타낸 표입니다. 종훈이의 키는 145 cm, 몸무게는 37 kg, 집에서 학교까지의 거리는 1.86 km일 때 □ 안에 알맞은 수를 써넣어 민영이에게 보낼 전자우편을 완성하시오. (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)",
+          "emphasis_spans": [
+            "전자우편을 완성하시오."
+          ],
+          "position": {
+            "x": 18.5,
+            "y": 122.0,
+            "width": 86.0,
+            "height": 38.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_007",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_208_TABLE",
+          "component_type": "data_table",
+          "content_type": "table",
+          "slot_id": "SLOT_P055_PROB2_TABLE",
+          "column": "left",
+          "original_text": "1 피트(ft) | 1 파운드(lb) | 1 마일(mi)\n약 30.48 cm | 약 0.453 kg | 약 1.61 km",
+          "normalized_text": "1 피트(ft): 약 30.48 cm / 1 파운드(lb): 약 0.453 kg / 1 마일(mi): 약 1.61 km",
+          "table_data": {
+            "rows": 2,
+            "cols": 3,
+            "headers": [
+              "1 피트(ft)",
+              "1 파운드(lb)",
+              "1 마일(mi)"
+            ],
+            "body": [
+              [
+                "약 30.48 cm",
+                "약 0.453 kg",
+                "약 1.61 km"
+              ]
+            ]
+          },
+          "asset_ref": "ASSET_P055_TABLE",
+          "position": {
+            "x": 18.0,
+            "y": 162.5,
+            "width": 86.5,
+            "height": 15.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_TABLE",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_008",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P055_208_EMAIL",
+          "component_type": "fill_in_blank_card",
+          "content_type": "image_text_interactive",
+          "slot_id": "SLOT_P055_PROB2_EMAIL",
+          "column": "left",
+          "original_text": "전자우편\nminyoung@email.com\n민영아, 안녕, 나 종훈이야,\n나는 그동안 많이 자라서 키는 약 □ 피트(ft),\n몸무게는 약 □ 파운드(lb)가 되었어.\n집에서 학교까지의 거리는 약 □ 마일(mi)이라\n버스를 타고 다녀.\n너는 어떻게 지내니?\n보내기",
+          "normalized_text": "전자우편 minyoung@email.com 민영아, 안녕, 나 종훈이야, 나는 그동안 많이 자라서 키는 약 [ ] 피트(ft), 몸무게는 약 [ ] 파운드(lb)가 되었어. 집에서 학교까지의 거리는 약 [ ] 마일(mi)이라 버스를 타고 다녀. 너는 어떻게 지내니? 보내기",
+          "expected_answers": [
+            "4.8",
+            "81.7",
+            "1.2"
+          ],
+          "asset_ref": "ASSET_P055_EMAIL",
+          "position": {
+            "x": 26.0,
+            "y": 182.0,
+            "width": 70.0,
+            "height": 58.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_EMAIL_CARD",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_009",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_TYPE_042",
+          "component_type": "type_concept_header",
+          "content_type": "section_heading",
+          "slot_id": "SLOT_P055_TYPE_HDR",
+          "column": "right",
+          "original_text": "유형 042  나누어 주고 남는 양 알아보기  049쪽 2-5",
+          "normalized_text": "유형 042 나누어 주고 남는 양 알아보기 (049쪽 2-5)",
+          "metadata": {
+            "type_code": "042",
+            "type_title": "나누어 주고 남는 양 알아보기",
+            "cross_refs": [
+              "049쪽 2-5"
+            ]
+          },
+          "position": {
+            "x": 114.0,
+            "y": 24.0,
+            "width": 85.5,
+            "height": 7.2,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_TYPE_HEADER",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_010",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_TYPE_042",
+          "component_type": "concept_example_prompt",
+          "content_type": "concept_explanation",
+          "slot_id": "SLOT_P055_TYPE_EXAMPLE",
+          "column": "right",
+          "original_text": "• 양파 10.4 kg을 한 상자에 2 kg씩 나누어 담을 때 담을 수 있는 상자는 몇 상자이고, 남는 양파의 무게는 몇 kg인지 각각 구하기",
+          "normalized_text": "양파 10.4 kg을 한 상자에 2 kg씩 나누어 담을 때 담을 수 있는 상자는 몇 상자이고, 남는 양파의 무게는 몇 kg인지 각각 구하기",
+          "highlight_spans": [
+            "10.4 kg",
+            "2 kg"
+          ],
+          "position": {
+            "x": 117.0,
+            "y": 34.0,
+            "width": 80.5,
+            "height": 15.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CONCEPT_BODY",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_011",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_TYPE_042",
+          "component_type": "concept_method_1",
+          "content_type": "worked_example",
+          "slot_id": "SLOT_P055_TYPE_M1",
+          "column": "right",
+          "original_text": "➜ 방법 1 뺄셈식으로 나타내어 구하기\n10.4 - 2 - 2 - 2 - 2 - 2 = 0.4 (5번)\n→ 상자 수: 5상자\n남는 양파의 무게: 0.4 kg",
+          "normalized_text": "방법 1 뺄셈식으로 나타내어 구하기: 10.4 - 2 - 2 - 2 - 2 - 2 = 0.4 (5번) → 상자 수: 5상자, 남는 양파의 무게: 0.4 kg",
+          "math_structure": {
+            "method_type": "repeated_subtraction",
+            "dividend": 10.4,
+            "divisor": 2,
+            "quotient_count": 5,
+            "remainder": 0.4,
+            "unit_quotient": "상자",
+            "unit_remainder": "kg"
+          },
+          "position": {
+            "x": 119.5,
+            "y": 51.5,
+            "width": 76.0,
+            "height": 25.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CONCEPT_WORKED",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_012",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_TYPE_042",
+          "component_type": "concept_method_2",
+          "content_type": "worked_example",
+          "slot_id": "SLOT_P055_TYPE_M2",
+          "column": "right",
+          "original_text": "방법 2 세로로 나타내어 구하기\n2 ) 10.4 -> 몫 5, 10, 나머지 0.4\n→ 상자 수: 5상자\n남는 양파의 무게: 0.4 kg",
+          "normalized_text": "방법 2 세로로 나타내어 구하기: 10.4 ÷ 2 = 몫 5, 나머지 0.4 → 상자 수: 5상자, 남는 양파의 무게: 0.4 kg",
+          "math_structure": {
+            "method_type": "vertical_division_decimal_remainder",
+            "divisor": "2",
+            "dividend": "10.4",
+            "quotient": "5",
+            "steps": [
+              "10",
+              "0.4"
+            ],
+            "decimal_alignment_guide": true
+          },
+          "position": {
+            "x": 124.0,
+            "y": 78.0,
+            "width": 72.0,
+            "height": 26.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CONCEPT_WORKED",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_013",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_209",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P055_PROB3_HDR",
+          "column": "right",
+          "original_text": "B0 209 대표 문제",
+          "normalized_text": "B0 209 대표 문제",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 209,
+            "is_representative": true
+          },
+          "position": {
+            "x": 110.2,
+            "y": 109.5,
+            "width": 26.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_014",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_209",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P055_PROB3_BODY",
+          "column": "right",
+          "original_text": "리본 8 cm로 정사각형 한 개를 만들 수 있습니다. 리본 43.4 cm로 똑같은 크기의 정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 cm인지 각각 구하시오.",
+          "normalized_text": "리본 8 cm로 정사각형 한 개를 만들 수 있습니다. 리본 43.4 cm로 똑같은 크기의 정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 cm인지 각각 구하시오.",
+          "emphasis_spans": [
+            "정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 cm"
+          ],
+          "position": {
+            "x": 113.8,
+            "y": 116.5,
+            "width": 85.5,
+            "height": 25.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_015",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_209",
+          "component_type": "answer_bracket_pair",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P055_PROB3_ANS",
+          "column": "right",
+          "original_text": "[          ,          ]",
+          "normalized_text": "[ , ]",
+          "expected_answer": "5개, 3.4 cm",
+          "position": {
+            "x": 144.0,
+            "y": 144.5,
+            "width": 55.5,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_016",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_210",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P055_PROB4_HDR",
+          "column": "right",
+          "original_text": "B0 210",
+          "normalized_text": "B0 210",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 210,
+            "is_representative": false
+          },
+          "position": {
+            "x": 110.2,
+            "y": 201.0,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_017",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_210",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P055_PROB4_BODY",
+          "column": "right",
+          "original_text": "비료 69.3 kg을 한 봉지에 2.2 kg씩 나누어 담으려고 합니다. 남는 비료의 양은 몇 kg입니까?",
+          "normalized_text": "비료 69.3 kg을 한 봉지에 2.2 kg씩 나누어 담으려고 합니다. 남는 비료의 양은 몇 kg입니까?",
+          "emphasis_spans": [
+            "남는 비료의 양은 몇 kg입니까?"
+          ],
+          "position": {
+            "x": 113.8,
+            "y": 208.0,
+            "width": 85.5,
+            "height": 14.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_018",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P055_PROB_210",
+          "component_type": "answer_bracket",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P055_PROB4_ANS",
+          "column": "right",
+          "original_text": "[               ]",
+          "normalized_text": "[ ]",
+          "expected_answer": "1.1 kg",
+          "position": {
+            "x": 164.0,
+            "y": 223.5,
+            "width": 35.5,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_019",
+          "section_id": "SEC_FOOTER",
+          "component_id": "COMP_FOOTER_RECTO",
+          "component_type": "footer_unit_label",
+          "content_type": "footer",
+          "slot_id": "SLOT_P055_FOOTER_UNIT",
+          "column": "right",
+          "original_text": "2. 소수의 나눗셈",
+          "normalized_text": "2. 소수의 나눗셈",
+          "position": {
+            "x": 169.0,
+            "y": 286.0,
+            "width": 20.5,
+            "height": 4.2,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_FOOTER_UNIT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P055_BLK_020",
+          "section_id": "SEC_FOOTER",
+          "component_id": "COMP_FOOTER_RECTO",
+          "component_type": "footer_page_number",
+          "content_type": "page_number",
+          "slot_id": "SLOT_P055_FOOTER_NUM",
+          "column": "right",
+          "original_text": "055",
+          "normalized_text": "055",
+          "position": {
+            "x": 192.0,
+            "y": 285.5,
+            "width": 8.0,
+            "height": 5.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PAGE_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        }
+      ]
+    },
+    {
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "printed_page_number": "056",
+      "pdf_page_number": 56,
+      "page_side": "even_verso",
+      "unit_id": "UNIT_002",
+      "unit_title": "2. 소수의 나눗셈",
+      "section_stage": "B 유형 뽀개기 (2)",
+      "page_type": "b_stage_type_practice_verso",
+      "template_id": "TPL_B_STAGE_2COL_VERSO",
+      "educational_purpose": "나누어 주고 남는 양의 심화 응용(유형 042 B0/B+ 3문항) 및 잘못된 소수 나눗셈 계산 찾아 바르게 고치기(유형 043 개념·대표·기본 문제) 학습",
+      "dimensions": {
+        "width": 210.0,
+        "height": 297.0,
+        "unit": "mm"
+      },
+      "assets": [
+        {
+          "asset_id": "ASSET_P056_ORIG",
+          "page_number": 56,
+          "file_name": "pdf_page_056.png",
+          "file_path": "assets/original_pages/pdf_page_056.png",
+          "size_px": {
+            "width": 1653,
+            "height": 2339
+          },
+          "asset_type": "original_page_scan",
+          "component_id": "PAGE_CANVAS"
+        },
+        {
+          "asset_id": "ASSET_P056_STAGE_ICON",
+          "page_number": 56,
+          "file_name": "p056_b_stage_header.png",
+          "file_path": "assets/icons/p056_b_stage_header.png",
+          "size_px": {
+            "width": 291,
+            "height": 110
+          },
+          "position": {
+            "x": 19.5,
+            "y": 7.5,
+            "width": 33.0,
+            "height": 12.5,
+            "unit": "mm"
+          },
+          "asset_type": "stage_badge_icon",
+          "component_id": "COMP_STAGE_HEADER"
+        }
+      ],
+      "text_blocks": [
+        {
+          "block_id": "P056_BLK_001",
+          "section_id": "SEC_HEADER",
+          "component_id": "COMP_STAGE_HEADER",
+          "component_type": "stage_header_badge",
+          "content_type": "section_heading",
+          "slot_id": "SLOT_P056_STAGE_HDR",
+          "column": "left",
+          "original_text": "B 유형 뽀개기 (2)",
+          "normalized_text": "B 유형 뽀개기 (2)",
+          "asset_ref": "ASSET_P056_STAGE_ICON",
+          "position": {
+            "x": 19.5,
+            "y": 7.5,
+            "width": 33.0,
+            "height": 12.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_STAGE_HEADER",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_002",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_211",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P056_PROB1_HDR",
+          "column": "left",
+          "original_text": "B0 211",
+          "normalized_text": "B0 211",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 211,
+            "is_representative": false
+          },
+          "position": {
+            "x": 16.5,
+            "y": 24.0,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_003",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_211",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P056_PROB1_BODY",
+          "column": "left",
+          "original_text": "들이가 52.5 L인 빈 수조에 들이가 2.4 L인 주전자로 물을 채우려고 합니다. 수조에 물을 가득 채우려면 주전자로 물을 적어도 몇 번 부어야 합니까?",
+          "normalized_text": "들이가 52.5 L인 빈 수조에 들이가 2.4 L인 주전자로 물을 채우려고 합니다. 수조에 물을 가득 채우려면 주전자로 물을 적어도 몇 번 부어야 합니까?",
+          "emphasis_spans": [
+            "물을 적어도 몇 번 부어야"
+          ],
+          "position": {
+            "x": 20.5,
+            "y": 31.0,
+            "width": 86.0,
+            "height": 26.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_004",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_211",
+          "component_type": "answer_bracket",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P056_PROB1_ANS",
+          "column": "left",
+          "original_text": "[               ]",
+          "normalized_text": "[ ]",
+          "expected_answer": "22번",
+          "position": {
+            "x": 70.5,
+            "y": 59.5,
+            "width": 36.0,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_005",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_212",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P056_PROB2_HDR",
+          "column": "left",
+          "original_text": "B+ 212",
+          "normalized_text": "B+ 212",
+          "metadata": {
+            "difficulty": "B+",
+            "problem_number": 212,
+            "is_representative": false
+          },
+          "position": {
+            "x": 16.5,
+            "y": 107.5,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_006",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_212",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P056_PROB2_BODY",
+          "column": "left",
+          "original_text": "어느 자선 단체에서 쌀 138.6 kg을 한 가구당 7 kg씩 나누어 주려고 합니다. 이 쌀을 남김없이 나누어 주려면 쌀은 적어도 몇 kg 더 필요한지 구하시오.",
+          "normalized_text": "어느 자선 단체에서 쌀 138.6 kg을 한 가구당 7 kg씩 나누어 주려고 합니다. 이 쌀을 남김없이 나누어 주려면 쌀은 적어도 몇 kg 더 필요한지 구하시오.",
+          "emphasis_spans": [
+            "적어도 몇 kg 더 필요한"
+          ],
+          "position": {
+            "x": 20.5,
+            "y": 114.5,
+            "width": 86.0,
+            "height": 26.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_007",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_212",
+          "component_type": "answer_bracket",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P056_PROB2_ANS",
+          "column": "left",
+          "original_text": "[               ]",
+          "normalized_text": "[ ]",
+          "expected_answer": "1.4 kg",
+          "position": {
+            "x": 70.5,
+            "y": 142.5,
+            "width": 36.0,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_008",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_213",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P056_PROB3_HDR",
+          "column": "left",
+          "original_text": "B+ 213",
+          "normalized_text": "B+ 213",
+          "metadata": {
+            "difficulty": "B+",
+            "problem_number": 213,
+            "is_representative": false
+          },
+          "position": {
+            "x": 16.5,
+            "y": 191.0,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_009",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_213",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P056_PROB3_BODY",
+          "column": "left",
+          "original_text": "색 테이프를 한 명에게 5 m씩 나누어 주면 7명에게 나누어 주고 3.1 m가 남습니다. 이 색 테이프와 길이가 같은 털실을 한 명에게 5.6 m씩 나누어 주려고 합니다. 털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 m인지 각각 구하시오.",
+          "normalized_text": "색 테이프를 한 명에게 5 m씩 나누어 주면 7명에게 나누어 주고 3.1 m가 남습니다. 이 색 테이프와 길이가 같은 털실을 한 명에게 5.6 m씩 나누어 주려고 합니다. 털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 m인지 각각 구하시오.",
+          "emphasis_spans": [
+            "털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 m"
+          ],
+          "position": {
+            "x": 20.5,
+            "y": 198.0,
+            "width": 86.0,
+            "height": 33.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_010",
+          "section_id": "SEC_LEFT_COL",
+          "component_id": "COMP_P056_PROB_213",
+          "component_type": "answer_bracket_pair",
+          "content_type": "answer_slot",
+          "slot_id": "SLOT_P056_PROB3_ANS",
+          "column": "left",
+          "original_text": "[          ,          ]",
+          "normalized_text": "[ , ]",
+          "expected_answer": "6명, 4.5 m",
+          "position": {
+            "x": 50.5,
+            "y": 232.0,
+            "width": 56.0,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_ANSWER_BRACKET",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_011",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_TYPE_043",
+          "component_type": "type_concept_header",
+          "content_type": "section_heading",
+          "slot_id": "SLOT_P056_TYPE_HDR",
+          "column": "right",
+          "original_text": "유형 043  잘못된 계산  047쪽 2-3 / 049쪽 2-5",
+          "normalized_text": "유형 043 잘못된 계산 (047쪽 2-3, 049쪽 2-5)",
+          "metadata": {
+            "type_code": "043",
+            "type_title": "잘못된 계산",
+            "cross_refs": [
+              "047쪽 2-3",
+              "049쪽 2-5"
+            ]
+          },
+          "position": {
+            "x": 116.0,
+            "y": 25.0,
+            "width": 86.0,
+            "height": 8.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_TYPE_HEADER",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_012",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_TYPE_043",
+          "component_type": "concept_example_prompt",
+          "content_type": "concept_explanation",
+          "slot_id": "SLOT_P056_TYPE_EXAMPLE",
+          "column": "right",
+          "original_text": "• 48 ÷ 3.2의 계산에서 잘못된 곳을 찾아 바르게 계산하기",
+          "normalized_text": "48 ÷ 3.2의 계산에서 잘못된 곳을 찾아 바르게 계산하기",
+          "underline_spans": [
+            "잘못된 곳"
+          ],
+          "position": {
+            "x": 118.5,
+            "y": 35.0,
+            "width": 53.0,
+            "height": 11.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CONCEPT_BODY",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_013",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_TYPE_043",
+          "component_type": "concept_wrong_calc_box",
+          "content_type": "worked_example",
+          "slot_id": "SLOT_P056_TYPE_WRONG",
+          "column": "right",
+          "original_text": "3.2 ) 48 -> 몫 1.5, 32, 160, 160, 0",
+          "normalized_text": "잘못된 계산: 3.2 ) 48, 몫 1.5, 32, 160, 160, 0",
+          "math_structure": {
+            "method_type": "vertical_division_error_sample",
+            "divisor": "3.2",
+            "dividend": "48",
+            "quotient": "1.5",
+            "steps": [
+              "32",
+              "160",
+              "160",
+              "0"
+            ],
+            "error_type": "decimal_point_misplaced_in_quotient"
+          },
+          "position": {
+            "x": 175.0,
+            "y": 35.5,
+            "width": 24.0,
+            "height": 31.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CALC_BOX",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_014",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_TYPE_043",
+          "component_type": "concept_rule_and_fix",
+          "content_type": "worked_example",
+          "slot_id": "SLOT_P056_TYPE_FIX",
+          "column": "right",
+          "original_text": "➜ 몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다.\n[바른 계산]\n3.2 ) 48 -> 몫 15, 32, 160, 160, 0",
+          "normalized_text": "몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다. [바른 계산] 3.2 ) 48, 몫 15, 32, 160, 160, 0",
+          "math_structure": {
+            "method_type": "vertical_division_correct_sample",
+            "divisor": "3.2",
+            "dividend": "48",
+            "quotient": "15",
+            "steps": [
+              "32",
+              "160",
+              "160",
+              "0"
+            ]
+          },
+          "position": {
+            "x": 121.0,
+            "y": 51.0,
+            "width": 52.0,
+            "height": 45.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CONCEPT_WORKED",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_015",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_214",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P056_PROB4_HDR",
+          "column": "right",
+          "original_text": "B0 214 대표 문제",
+          "normalized_text": "B0 214 대표 문제",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 214,
+            "is_representative": true
+          },
+          "position": {
+            "x": 112.2,
+            "y": 101.5,
+            "width": 26.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_016",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_214",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P056_PROB4_BODY",
+          "column": "right",
+          "original_text": "계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+          "normalized_text": "계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+          "underline_spans": [
+            "잘못된 곳"
+          ],
+          "emphasis_spans": [
+            "바르게 계산"
+          ],
+          "position": {
+            "x": 116.0,
+            "y": 108.5,
+            "width": 86.0,
+            "height": 6.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_017",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_214",
+          "component_type": "error_correction_workspace",
+          "content_type": "math_workspace",
+          "slot_id": "SLOT_P056_PROB4_WORK",
+          "column": "right",
+          "original_text": "8.5 ) 204 (몫 2.4, 170, 340, 340, 0) → [ 8.5 ) 204 ]",
+          "normalized_text": "잘못된 계산: 8.5 ) 204, 몫 2.4 → 바르게 계산하기: 8.5 ) 204",
+          "math_structure": {
+            "given_wrong": {
+              "divisor": "8.5",
+              "dividend": "204",
+              "quotient": "2.4",
+              "steps": [
+                "170",
+                "340",
+                "340",
+                "0"
+              ]
+            },
+            "prompt_box": {
+              "divisor": "8.5",
+              "dividend": "204"
+            },
+            "expected_correct": {
+              "quotient": "24",
+              "steps": [
+                "170",
+                "340",
+                "340",
+                "0"
+              ]
+            }
+          },
+          "position": {
+            "x": 122.0,
+            "y": 117.0,
+            "width": 73.0,
+            "height": 37.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CALC_BOX",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_018",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_215",
+          "component_type": "problem_header",
+          "content_type": "problem_number",
+          "slot_id": "SLOT_P056_PROB5_HDR",
+          "column": "right",
+          "original_text": "B0 215",
+          "normalized_text": "B0 215",
+          "metadata": {
+            "difficulty": "B0",
+            "problem_number": 215,
+            "is_representative": false
+          },
+          "position": {
+            "x": 112.2,
+            "y": 171.0,
+            "width": 16.0,
+            "height": 6.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PROBLEM_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_019",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_215",
+          "component_type": "problem_statement",
+          "content_type": "exercise_question",
+          "slot_id": "SLOT_P056_PROB5_BODY",
+          "column": "right",
+          "original_text": "귤 25.2 kg을 한 상자에 6 kg씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 귤의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+          "normalized_text": "귤 25.2 kg을 한 상자에 6 kg씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 귤의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+          "underline_spans": [
+            "잘못된 곳"
+          ],
+          "emphasis_spans": [
+            "바르게 계산"
+          ],
+          "position": {
+            "x": 116.0,
+            "y": 178.0,
+            "width": 86.0,
+            "height": 26.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_BODY_TEXT",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_020",
+          "section_id": "SEC_RIGHT_COL",
+          "component_id": "COMP_P056_PROB_215",
+          "component_type": "error_correction_workspace_with_answers",
+          "content_type": "math_workspace",
+          "slot_id": "SLOT_P056_PROB5_WORK",
+          "column": "right",
+          "original_text": "6 ) 25.2 (몫 4.2, 24, 12, 12, 0)\n상자 수: 4상자\n남는 귤의 무게: 0.2 kg\n→\n[ 6 ) 25.2\n상자 수 [          ]\n남는 귤의 무게\n[          ] ]",
+          "normalized_text": "잘못된 계산: 6 ) 25.2, 몫 4.2, 상자 수 4상자, 남는 귤의 무게 0.2 kg → 바르게 계산하기: 6 ) 25.2, 상자 수 [ ], 남는 귤의 무게 [ ]",
+          "math_structure": {
+            "given_wrong": {
+              "divisor": "6",
+              "dividend": "25.2",
+              "quotient": "4.2",
+              "steps": [
+                "24",
+                "12",
+                "12",
+                "0"
+              ],
+              "labels": [
+                "상자 수: 4상자",
+                "남는 귤의 무게: 0.2 kg"
+              ]
+            },
+            "prompt_box": {
+              "divisor": "6",
+              "dividend": "25.2",
+              "answer_labels": [
+                "상자 수 [     ]",
+                "남는 귤의 무게 [     ]"
+              ]
+            },
+            "expected_correct": {
+              "quotient": "4",
+              "remainder": "1.2",
+              "answers": [
+                "4상자",
+                "1.2 kg"
+              ]
+            }
+          },
+          "position": {
+            "x": 119.5,
+            "y": 206.5,
+            "width": 80.5,
+            "height": 57.5,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_CALC_BOX",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        },
+        {
+          "block_id": "P056_BLK_021",
+          "section_id": "SEC_FOOTER",
+          "component_id": "COMP_FOOTER_VERSO",
+          "component_type": "footer_page_number",
+          "content_type": "page_number",
+          "slot_id": "SLOT_P056_FOOTER_NUM",
+          "column": "left",
+          "original_text": "056",
+          "normalized_text": "056",
+          "position": {
+            "x": 20.5,
+            "y": 285.5,
+            "width": 8.0,
+            "height": 5.0,
+            "unit": "mm"
+          },
+          "style_id": "STYLE_PAGE_NUM",
+          "ocr_confidence": 1.0,
+          "ocr_corrected": false
+        }
+      ],
+      "reading_order": [
+        "P056_BLK_001",
+        "P056_BLK_002",
+        "P056_BLK_003",
+        "P056_BLK_004",
+        "P056_BLK_005",
+        "P056_BLK_006",
+        "P056_BLK_007",
+        "P056_BLK_008",
+        "P056_BLK_009",
+        "P056_BLK_010",
+        "P056_BLK_011",
+        "P056_BLK_012",
+        "P056_BLK_013",
+        "P056_BLK_014",
+        "P056_BLK_015",
+        "P056_BLK_016",
+        "P056_BLK_017",
+        "P056_BLK_018",
+        "P056_BLK_019",
+        "P056_BLK_020",
+        "P056_BLK_021"
+      ]
+    }
+  ]
+}

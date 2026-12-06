@@ -1,0 +1,58 @@
+{
+  "patterns": [
+    {
+      "pattern_id": "PAT_ROUNDING_RATIO",
+      "source_problem": 207,
+      "structure": "기준 거리/시간 제시 → 새로운 거리 제시 → 반올림 자리수 지정",
+      "answer_slot": "약 [   ]"
+    },
+    {
+      "pattern_id": "PAT_UNIT_CONVERT_UI",
+      "source_problem": 208,
+      "structure": "3열 단위 환산표 + 실생활 UI 카드(빈칸 3개) + 반올림 조건",
+      "answer_slot": "3x inline □"
+    },
+    {
+      "pattern_id": "PAT_QUOTIENT_AND_REMAINDER",
+      "source_problem": 209,
+      "structure": "1개당 필요량 + 전체량 → 최대 개수와 남는 양 각각 구하기",
+      "answer_slot": "[   ,   ]"
+    },
+    {
+      "pattern_id": "PAT_REMAINDER_ONLY",
+      "source_problem": 210,
+      "structure": "전체량 ÷ 1봉지당 양 → 남는 양만 구하기",
+      "answer_slot": "[   ]"
+    },
+    {
+      "pattern_id": "PAT_CEILING_COUNT",
+      "source_problem": 211,
+      "structure": "전체 용량 ÷ 1회 용량 → 가득 채우기 위한 최소 횟수(몫+1)",
+      "answer_slot": "[   ]"
+    },
+    {
+      "pattern_id": "PAT_DEFICIT_NEEDED",
+      "source_problem": 212,
+      "structure": "전체량 ÷ 1단위량 → 남김없이 나누기 위해 더 필요한 최소량(나누는 수 - 나머지)",
+      "answer_slot": "[   ]"
+    },
+    {
+      "pattern_id": "PAT_REVERSE_AND_REDISTRIBUTE",
+      "source_problem": 213,
+      "structure": "(1인당 양 × 인원 + 나머지)로 전체량 역산 → 새로운 1인당 양으로 재분배하여 몫과 나머지 구하기",
+      "answer_slot": "[   ,   ]"
+    },
+    {
+      "pattern_id": "PAT_ERROR_FIX_PURE",
+      "source_problem": 214,
+      "structure": "소수점 위치가 틀린 세로셈 제시 → 화살표 → 빈 계산 박스에 바르게 계산",
+      "answer_slot": "correction_box"
+    },
+    {
+      "pattern_id": "PAT_ERROR_FIX_CONTEXT",
+      "source_problem": 215,
+      "structure": "나머지 해석이 틀린 실생활 세로셈 + 잘못된 답 제시 → 바르게 계산 + 상자 수/남는 무게 슬롯",
+      "answer_slot": "correction_box + 2 slots"
+    }
+  ]
+}

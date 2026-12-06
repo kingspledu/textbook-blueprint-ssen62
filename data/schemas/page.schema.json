@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TextbookBlueprintPage",
+  "type": "object",
+  "required": [
+    "page_id",
+    "page_number",
+    "unit_id",
+    "page_type",
+    "reading_order",
+    "text_blocks"
+  ],
+  "properties": {
+    "page_id": {
+      "type": "string",
+      "pattern": "^PAGE_[0-9]{3}$"
+    },
+    "page_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "unit_id": {
+      "type": "string"
+    },
+    "page_type": {
+      "type": "string"
+    },
+    "reading_order": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "text_blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "block_id",
+          "component_type",
+          "content_type",
+          "original_text",
+          "normalized_text",
+          "position",
+          "style_id"
+        ],
+        "properties": {
+          "block_id": {
+            "type": "string"
+          },
+          "component_type": {
+            "type": "string"
+          },
+          "content_type": {
+            "type": "string"
+          },
+          "original_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalized_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "position": {
+            "type": "object",
+            "required": [
+              "x",
+              "y",
+              "width",
+              "height",
+              "unit"
+            ],
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "width": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "height": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "mm",
+                  "pt",
+                  "px"
+                ]
+              }
+            }
+          },
+          "style_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

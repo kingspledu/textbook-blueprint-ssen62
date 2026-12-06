@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "colors": {
+    "brand": {
+      "stage_b_lime": "#D8EA65",
+      "type_badge_green": "#85C666",
+      "problem_num_teal": "#58857F"
+    },
+    "badges": {
+      "difficulty_b0_olive": "#909380",
+      "difficulty_bplus_magenta": "#BA5D73",
+      "representative_coral": "#F0896B",
+      "method_lavender": "#AE8DAE"
+    },
+    "semantic": {
+      "highlight_pink_num": "#CA83A9",
+      "decimal_guide_red": "#D9536F",
+      "table_header_blue": "#BFDBFC",
+      "table_border_gray": "#A9B4C0",
+      "email_header_charcoal": "#434C52",
+      "email_button_blue": "#5A7AB8"
+    },
+    "neutral": {
+      "page_bg": "#FFFFFF",
+      "concept_header_bg": "#EEEEEC",
+      "concept_box_border": "#8E918F",
+      "calc_box_border": "#7A7E80",
+      "column_divider": "#B8BCBA",
+      "body_text": "#231F20",
+      "secondary_text": "#58595B",
+      "footer_text": "#4D4E50"
+    }
+  },
+  "radii_mm": {
+    "concept_box": 3.0,
+    "type_badge": 1.5,
+    "difficulty_pill": 2.0,
+    "method_pill": 2.0,
+    "calc_box": 2.5,
+    "table_corner": 1.2
+  },
+  "strokes_pt": {
+    "concept_box_border": 0.75,
+    "calc_box_border": 0.7,
+    "column_divider": 0.6,
+    "table_border": 0.6,
+    "division_bracket": 0.8
+  },
+  "spacing_mm": {
+    "problem_header_to_body": 1.8,
+    "problem_body_to_answer": 4.0,
+    "concept_box_padding": 3.5,
+    "column_inner_indent": 3.8
+  }
+}

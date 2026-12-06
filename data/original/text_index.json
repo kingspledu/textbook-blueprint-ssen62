@@ -1,0 +1,420 @@
+{
+  "book_id": "SSEN_ELEM_6_2",
+  "total_indexed_blocks": 41,
+  "pages_indexed": [
+    55,
+    56
+  ],
+  "entries": [
+    {
+      "block_id": "P055_BLK_001",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_reference_bar",
+      "content_type": "metadata_reference",
+      "original_text": "↪ 빠른 정답 04쪽, 자세한 풀이 30쪽",
+      "normalized_text": "빠른 정답 04쪽, 자세한 풀이 30쪽"
+    },
+    {
+      "block_id": "P055_BLK_002",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 207",
+      "normalized_text": "B0 207"
+    },
+    {
+      "block_id": "P055_BLK_003",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "번개가 친 곳에서 17 km 떨어진 곳에서는 번개가 친 지 약 1분 뒤에 천둥소리를 들을 수 있습니다. 번개가 친 곳에서 12 km 떨어진 곳에서는 번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지 반올림하여 소수 둘째 자리까지 나타내시오. (단, 온도는 일정합니다.)",
+      "normalized_text": "번개가 친 곳에서 17 km 떨어진 곳에서는 번개가 친 지 약 1분 뒤에 천둥소리를 들을 수 있습니다. 번개가 친 곳에서 12 km 떨어진 곳에서는 번개가 친 지 약 몇 분 뒤에 천둥소리를 들을 수 있는지 반올림하여 소수 둘째 자리까지 나타내시오. (단, 온도는 일정합니다.)"
+    },
+    {
+      "block_id": "P055_BLK_004",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket",
+      "content_type": "answer_slot",
+      "original_text": "약 [               ]",
+      "normalized_text": "약 [ ]"
+    },
+    {
+      "block_id": "P055_BLK_005",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B+ 208",
+      "normalized_text": "B+ 208"
+    },
+    {
+      "block_id": "P055_BLK_006",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "다음은 단위 사이의 관계를 나타낸 표입니다. 종훈이의 키는 145 cm, 몸무게는 37 kg, 집에서 학교까지의 거리는 1.86 km일 때 □ 안에 알맞은 수를 써넣어 민영이에게 보낼 전자우편을 완성하시오. (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)",
+      "normalized_text": "다음은 단위 사이의 관계를 나타낸 표입니다. 종훈이의 키는 145 cm, 몸무게는 37 kg, 집에서 학교까지의 거리는 1.86 km일 때 □ 안에 알맞은 수를 써넣어 민영이에게 보낼 전자우편을 완성하시오. (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)"
+    },
+    {
+      "block_id": "P055_BLK_007",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "data_table",
+      "content_type": "table",
+      "original_text": "1 피트(ft) | 1 파운드(lb) | 1 마일(mi)\n약 30.48 cm | 약 0.453 kg | 약 1.61 km",
+      "normalized_text": "1 피트(ft): 약 30.48 cm / 1 파운드(lb): 약 0.453 kg / 1 마일(mi): 약 1.61 km"
+    },
+    {
+      "block_id": "P055_BLK_008",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "fill_in_blank_card",
+      "content_type": "image_text_interactive",
+      "original_text": "전자우편\nminyoung@email.com\n민영아, 안녕, 나 종훈이야,\n나는 그동안 많이 자라서 키는 약 □ 피트(ft),\n몸무게는 약 □ 파운드(lb)가 되었어.\n집에서 학교까지의 거리는 약 □ 마일(mi)이라\n버스를 타고 다녀.\n너는 어떻게 지내니?\n보내기",
+      "normalized_text": "전자우편 minyoung@email.com 민영아, 안녕, 나 종훈이야, 나는 그동안 많이 자라서 키는 약 [ ] 피트(ft), 몸무게는 약 [ ] 파운드(lb)가 되었어. 집에서 학교까지의 거리는 약 [ ] 마일(mi)이라 버스를 타고 다녀. 너는 어떻게 지내니? 보내기"
+    },
+    {
+      "block_id": "P055_BLK_009",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "type_concept_header",
+      "content_type": "section_heading",
+      "original_text": "유형 042  나누어 주고 남는 양 알아보기  049쪽 2-5",
+      "normalized_text": "유형 042 나누어 주고 남는 양 알아보기 (049쪽 2-5)"
+    },
+    {
+      "block_id": "P055_BLK_010",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_example_prompt",
+      "content_type": "concept_explanation",
+      "original_text": "• 양파 10.4 kg을 한 상자에 2 kg씩 나누어 담을 때 담을 수 있는 상자는 몇 상자이고, 남는 양파의 무게는 몇 kg인지 각각 구하기",
+      "normalized_text": "양파 10.4 kg을 한 상자에 2 kg씩 나누어 담을 때 담을 수 있는 상자는 몇 상자이고, 남는 양파의 무게는 몇 kg인지 각각 구하기"
+    },
+    {
+      "block_id": "P055_BLK_011",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_method_1",
+      "content_type": "worked_example",
+      "original_text": "➜ 방법 1 뺄셈식으로 나타내어 구하기\n10.4 - 2 - 2 - 2 - 2 - 2 = 0.4 (5번)\n→ 상자 수: 5상자\n남는 양파의 무게: 0.4 kg",
+      "normalized_text": "방법 1 뺄셈식으로 나타내어 구하기: 10.4 - 2 - 2 - 2 - 2 - 2 = 0.4 (5번) → 상자 수: 5상자, 남는 양파의 무게: 0.4 kg"
+    },
+    {
+      "block_id": "P055_BLK_012",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_method_2",
+      "content_type": "worked_example",
+      "original_text": "방법 2 세로로 나타내어 구하기\n2 ) 10.4 -> 몫 5, 10, 나머지 0.4\n→ 상자 수: 5상자\n남는 양파의 무게: 0.4 kg",
+      "normalized_text": "방법 2 세로로 나타내어 구하기: 10.4 ÷ 2 = 몫 5, 나머지 0.4 → 상자 수: 5상자, 남는 양파의 무게: 0.4 kg"
+    },
+    {
+      "block_id": "P055_BLK_013",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 209 대표 문제",
+      "normalized_text": "B0 209 대표 문제"
+    },
+    {
+      "block_id": "P055_BLK_014",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "리본 8 cm로 정사각형 한 개를 만들 수 있습니다. 리본 43.4 cm로 똑같은 크기의 정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 cm인지 각각 구하시오.",
+      "normalized_text": "리본 8 cm로 정사각형 한 개를 만들 수 있습니다. 리본 43.4 cm로 똑같은 크기의 정사각형을 몇 개까지 만들 수 있고, 남는 리본은 몇 cm인지 각각 구하시오."
+    },
+    {
+      "block_id": "P055_BLK_015",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket_pair",
+      "content_type": "answer_slot",
+      "original_text": "[          ,          ]",
+      "normalized_text": "[ , ]"
+    },
+    {
+      "block_id": "P055_BLK_016",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 210",
+      "normalized_text": "B0 210"
+    },
+    {
+      "block_id": "P055_BLK_017",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "비료 69.3 kg을 한 봉지에 2.2 kg씩 나누어 담으려고 합니다. 남는 비료의 양은 몇 kg입니까?",
+      "normalized_text": "비료 69.3 kg을 한 봉지에 2.2 kg씩 나누어 담으려고 합니다. 남는 비료의 양은 몇 kg입니까?"
+    },
+    {
+      "block_id": "P055_BLK_018",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket",
+      "content_type": "answer_slot",
+      "original_text": "[               ]",
+      "normalized_text": "[ ]"
+    },
+    {
+      "block_id": "P055_BLK_019",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "footer_unit_label",
+      "content_type": "footer",
+      "original_text": "2. 소수의 나눗셈",
+      "normalized_text": "2. 소수의 나눗셈"
+    },
+    {
+      "block_id": "P055_BLK_020",
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "unit_id": "UNIT_002",
+      "component_type": "footer_page_number",
+      "content_type": "page_number",
+      "original_text": "055",
+      "normalized_text": "055"
+    },
+    {
+      "block_id": "P056_BLK_001",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "stage_header_badge",
+      "content_type": "section_heading",
+      "original_text": "B 유형 뽀개기 (2)",
+      "normalized_text": "B 유형 뽀개기 (2)"
+    },
+    {
+      "block_id": "P056_BLK_002",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 211",
+      "normalized_text": "B0 211"
+    },
+    {
+      "block_id": "P056_BLK_003",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "들이가 52.5 L인 빈 수조에 들이가 2.4 L인 주전자로 물을 채우려고 합니다. 수조에 물을 가득 채우려면 주전자로 물을 적어도 몇 번 부어야 합니까?",
+      "normalized_text": "들이가 52.5 L인 빈 수조에 들이가 2.4 L인 주전자로 물을 채우려고 합니다. 수조에 물을 가득 채우려면 주전자로 물을 적어도 몇 번 부어야 합니까?"
+    },
+    {
+      "block_id": "P056_BLK_004",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket",
+      "content_type": "answer_slot",
+      "original_text": "[               ]",
+      "normalized_text": "[ ]"
+    },
+    {
+      "block_id": "P056_BLK_005",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B+ 212",
+      "normalized_text": "B+ 212"
+    },
+    {
+      "block_id": "P056_BLK_006",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "어느 자선 단체에서 쌀 138.6 kg을 한 가구당 7 kg씩 나누어 주려고 합니다. 이 쌀을 남김없이 나누어 주려면 쌀은 적어도 몇 kg 더 필요한지 구하시오.",
+      "normalized_text": "어느 자선 단체에서 쌀 138.6 kg을 한 가구당 7 kg씩 나누어 주려고 합니다. 이 쌀을 남김없이 나누어 주려면 쌀은 적어도 몇 kg 더 필요한지 구하시오."
+    },
+    {
+      "block_id": "P056_BLK_007",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket",
+      "content_type": "answer_slot",
+      "original_text": "[               ]",
+      "normalized_text": "[ ]"
+    },
+    {
+      "block_id": "P056_BLK_008",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B+ 213",
+      "normalized_text": "B+ 213"
+    },
+    {
+      "block_id": "P056_BLK_009",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "색 테이프를 한 명에게 5 m씩 나누어 주면 7명에게 나누어 주고 3.1 m가 남습니다. 이 색 테이프와 길이가 같은 털실을 한 명에게 5.6 m씩 나누어 주려고 합니다. 털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 m인지 각각 구하시오.",
+      "normalized_text": "색 테이프를 한 명에게 5 m씩 나누어 주면 7명에게 나누어 주고 3.1 m가 남습니다. 이 색 테이프와 길이가 같은 털실을 한 명에게 5.6 m씩 나누어 주려고 합니다. 털실을 몇 명까지 나누어 줄 수 있고, 남는 털실은 몇 m인지 각각 구하시오."
+    },
+    {
+      "block_id": "P056_BLK_010",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "answer_bracket_pair",
+      "content_type": "answer_slot",
+      "original_text": "[          ,          ]",
+      "normalized_text": "[ , ]"
+    },
+    {
+      "block_id": "P056_BLK_011",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "type_concept_header",
+      "content_type": "section_heading",
+      "original_text": "유형 043  잘못된 계산  047쪽 2-3 / 049쪽 2-5",
+      "normalized_text": "유형 043 잘못된 계산 (047쪽 2-3, 049쪽 2-5)"
+    },
+    {
+      "block_id": "P056_BLK_012",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_example_prompt",
+      "content_type": "concept_explanation",
+      "original_text": "• 48 ÷ 3.2의 계산에서 잘못된 곳을 찾아 바르게 계산하기",
+      "normalized_text": "48 ÷ 3.2의 계산에서 잘못된 곳을 찾아 바르게 계산하기"
+    },
+    {
+      "block_id": "P056_BLK_013",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_wrong_calc_box",
+      "content_type": "worked_example",
+      "original_text": "3.2 ) 48 -> 몫 1.5, 32, 160, 160, 0",
+      "normalized_text": "잘못된 계산: 3.2 ) 48, 몫 1.5, 32, 160, 160, 0"
+    },
+    {
+      "block_id": "P056_BLK_014",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "concept_rule_and_fix",
+      "content_type": "worked_example",
+      "original_text": "➜ 몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다.\n[바른 계산]\n3.2 ) 48 -> 몫 15, 32, 160, 160, 0",
+      "normalized_text": "몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다. [바른 계산] 3.2 ) 48, 몫 15, 32, 160, 160, 0"
+    },
+    {
+      "block_id": "P056_BLK_015",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 214 대표 문제",
+      "normalized_text": "B0 214 대표 문제"
+    },
+    {
+      "block_id": "P056_BLK_016",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+      "normalized_text": "계산이 잘못된 곳을 찾아 바르게 계산해 보시오."
+    },
+    {
+      "block_id": "P056_BLK_017",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "error_correction_workspace",
+      "content_type": "math_workspace",
+      "original_text": "8.5 ) 204 (몫 2.4, 170, 340, 340, 0) → [ 8.5 ) 204 ]",
+      "normalized_text": "잘못된 계산: 8.5 ) 204, 몫 2.4 → 바르게 계산하기: 8.5 ) 204"
+    },
+    {
+      "block_id": "P056_BLK_018",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_header",
+      "content_type": "problem_number",
+      "original_text": "B0 215",
+      "normalized_text": "B0 215"
+    },
+    {
+      "block_id": "P056_BLK_019",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "problem_statement",
+      "content_type": "exercise_question",
+      "original_text": "귤 25.2 kg을 한 상자에 6 kg씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 귤의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 잘못된 곳을 찾아 바르게 계산해 보시오.",
+      "normalized_text": "귤 25.2 kg을 한 상자에 6 kg씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 귤의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 잘못된 곳을 찾아 바르게 계산해 보시오."
+    },
+    {
+      "block_id": "P056_BLK_020",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "error_correction_workspace_with_answers",
+      "content_type": "math_workspace",
+      "original_text": "6 ) 25.2 (몫 4.2, 24, 12, 12, 0)\n상자 수: 4상자\n남는 귤의 무게: 0.2 kg\n→\n[ 6 ) 25.2\n상자 수 [          ]\n남는 귤의 무게\n[          ] ]",
+      "normalized_text": "잘못된 계산: 6 ) 25.2, 몫 4.2, 상자 수 4상자, 남는 귤의 무게 0.2 kg → 바르게 계산하기: 6 ) 25.2, 상자 수 [ ], 남는 귤의 무게 [ ]"
+    },
+    {
+      "block_id": "P056_BLK_021",
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "unit_id": "UNIT_002",
+      "component_type": "footer_page_number",
+      "content_type": "page_number",
+      "original_text": "056",
+      "normalized_text": "056"
+    }
+  ]
+}

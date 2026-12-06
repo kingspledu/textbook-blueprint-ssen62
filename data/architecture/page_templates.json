@@ -1,0 +1,101 @@
+{
+  "templates": [
+    {
+      "template_id": "TPL_B_STAGE_2COL_RECTO",
+      "name": "B단계 유형 뽀개기 홀수쪽(오른쪽 면) 2단 레이아웃",
+      "page_size_mm": {
+        "width": 210.0,
+        "height": 297.0
+      },
+      "margins_mm": {
+        "top": 15.5,
+        "bottom": 12.0,
+        "left_gutter": 15.0,
+        "right_outer": 10.5
+      },
+      "divider_x_mm": 109.1,
+      "columns": [
+        {
+          "id": "left",
+          "x": 15.0,
+          "width": 90.0,
+          "slots": 2,
+          "slot_types": [
+            "word_problem_medium",
+            "table_and_ui_card_problem"
+          ]
+        },
+        {
+          "id": "right",
+          "x": 113.5,
+          "width": 86.0,
+          "slots": 3,
+          "slot_types": [
+            "type_concept_box",
+            "representative_problem",
+            "word_problem_short"
+          ]
+        }
+      ],
+      "header": {
+        "type": "answer_reference_bar",
+        "align": "right",
+        "y_mm": 15.6
+      },
+      "footer": {
+        "type": "unit_and_page_number",
+        "align": "right",
+        "y_mm": 285.5
+      }
+    },
+    {
+      "template_id": "TPL_B_STAGE_2COL_VERSO",
+      "name": "B단계 유형 뽀개기 짝수쪽(왼쪽 면) 2단 레이아웃",
+      "page_size_mm": {
+        "width": 210.0,
+        "height": 297.0
+      },
+      "margins_mm": {
+        "top": 7.5,
+        "bottom": 12.0,
+        "left_outer": 16.5,
+        "right_gutter": 8.0
+      },
+      "divider_x_mm": 111.8,
+      "columns": [
+        {
+          "id": "left",
+          "x": 16.5,
+          "width": 90.5,
+          "slots": 3,
+          "slot_types": [
+            "word_problem_short",
+            "word_problem_short",
+            "word_problem_medium"
+          ]
+        },
+        {
+          "id": "right",
+          "x": 115.5,
+          "width": 86.5,
+          "slots": 3,
+          "slot_types": [
+            "type_concept_box_error_fix",
+            "error_fix_workspace",
+            "error_fix_workspace_with_answers"
+          ]
+        }
+      ],
+      "header": {
+        "type": "stage_header_badge",
+        "align": "left",
+        "y_mm": 7.5
+      },
+      "footer": {
+        "type": "page_number_only",
+        "align": "left",
+        "y_mm": 285.5
+      }
+    }
+  ]
+}

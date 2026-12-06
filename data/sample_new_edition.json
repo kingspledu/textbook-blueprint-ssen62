@@ -1,0 +1,220 @@
+{
+  "edition_id": "NEW_EDITION_SPACE_SCIENCE_V1",
+  "theme": "우주 탐사와 과학 실험 (동일 판본 규격 신규 콘텐츠 예시)",
+  "source_blueprint_id": "SSEN_ELEM_6_2",
+  "pages": [
+    {
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "printed_page_number": "055",
+      "unit_title": "2. 소수의 나눗셈",
+      "answer_ref": "↪ 빠른 정답 04쪽, 자세한 풀이 30쪽",
+      "left_problems": [
+        {
+          "difficulty": "B0",
+          "number": "207",
+          "is_representative": false,
+          "body": "탐사 로봇이 19 m 이동하는 데 약 1분이 걸립니다. 이 탐사 로봇이 14 m 떨어진 암석까지 이동하는 데는 **약 몇 분이 걸리는지** 반올림하여 소수 둘째 자리까지 나타내시오. (단, 이동 속력은 일정합니다.)",
+          "answer_slot": "약 [               ]",
+          "expected_answer": "0.74분"
+        },
+        {
+          "difficulty": "B+",
+          "number": "208",
+          "is_representative": false,
+          "body": "다음은 우주 기지에서 사용하는 단위 사이의 관계를 나타낸 표입니다. 우주선 모형의 길이는 165 cm, 질량은 42 kg, 활주로의 길이는 2.45 km일 때 □ 안에 알맞은 수를 써넣어 연구원에게 보낼 **탐사 보고서를 완성하시오.** (단, 나눗셈의 몫을 반올림하여 소수 첫째 자리까지 나타내시오.)",
+          "table": {
+            "headers": [
+              "1 피트(ft)",
+              "1 파운드(lb)",
+              "1 마일(mi)"
+            ],
+            "row": [
+              "약 30.48 cm",
+              "약 0.453 kg",
+              "약 1.61 km"
+            ]
+          },
+          "email_card": {
+            "title": "탐사 보고서",
+            "to": "control@space-lab.org",
+            "lines": [
+              "지휘관님, 안녕하세요. 수진 연구원입니다.",
+              "신규 탐사 모형의 길이는 약 [   ] 피트(ft),",
+              "질량은 약 [   ] 파운드(lb)로 측정되었습니다.",
+              "활주로 길이는 약 [   ] 마일(mi)이어서",
+              "이륙 준비를 마쳤습니다.",
+              "승인을 부탁드립니다."
+            ],
+            "button": "전송"
+          },
+          "expected_answer": "5.4, 92.7, 1.5"
+        }
+      ],
+      "concept_box": {
+        "type_code": "유형 042",
+        "type_title": "나누어 주고 남는 양 알아보기",
+        "cross_refs": [
+          "049쪽 2-5"
+        ],
+        "bullet": "우주 식량 12.6 kg을 한 통에 3 kg씩 나누어 담을 때 담을 수 있는 통은 몇 통이고, 남는 식량의 무게는 몇 kg인지 각각 구하기",
+        "method1_title": "뺄셈식으로 나타내어 구하기",
+        "method1_eq": "12.6 - 3 - 3 - 3 - 3 = 0.6",
+        "method1_count": "4번",
+        "method1_results": [
+          "통 수: 4통",
+          "남는 식량의 무게: 0.6 kg"
+        ],
+        "method2_title": "세로로 나타내어 구하기",
+        "method2_div": {
+          "divisor": "3",
+          "dividend": "12.6",
+          "quotient": "4",
+          "product": "12",
+          "remainder": "0.6"
+        },
+        "method2_results": [
+          "통 수: 4통",
+          "남는 식량의 무게: 0.6 kg"
+        ]
+      },
+      "right_problems": [
+        {
+          "difficulty": "B0",
+          "number": "209",
+          "is_representative": true,
+          "body": "태양광 케이블 6 m로 전지판 한 개를 연결할 수 있습니다. 케이블 38.5 m로 똑같은 크기의 **전지판을 몇 개까지 연결할 수 있고, 남는 케이블은 몇 m**인지 각각 구하시오.",
+          "answer_slot": "[          ,          ]",
+          "expected_answer": "6개, 2.5 m"
+        },
+        {
+          "difficulty": "B0",
+          "number": "210",
+          "is_representative": false,
+          "body": "화성 토양 시료 58.4 kg을 한 보관함에 2.5 kg씩 나누어 담으려고 합니다. **남는 시료의 양은 몇 kg입니까?**",
+          "answer_slot": "[               ]",
+          "expected_answer": "0.9 kg"
+        }
+      ]
+    },
+    {
+      "page_id": "PAGE_056",
+      "page_number": 56,
+      "printed_page_number": "056",
+      "stage_header": "B 유형 뽀개기 (2)",
+      "left_problems": [
+        {
+          "difficulty": "B0",
+          "number": "211",
+          "is_representative": false,
+          "body": "들이가 46.8 L인 빈 산소 탱크에 들이가 2.5 L인 보조 용기로 액체 산소를 채우려고 합니다. 탱크를 가득 채우려면 보조 용기로 **산소를 적어도 몇 번 부어야** 합니까?",
+          "answer_slot": "[               ]",
+          "expected_answer": "19번"
+        },
+        {
+          "difficulty": "B+",
+          "number": "212",
+          "is_representative": false,
+          "body": "과학 동아리에서 배양액 124.2 kg을 한 실험실당 8 kg씩 나누어 주려고 합니다. 이 배양액을 남김없이 나누어 주려면 배양액은 **적어도 몇 kg 더 필요한**지 구하시오.",
+          "answer_slot": "[               ]",
+          "expected_answer": "3.8 kg"
+        },
+        {
+          "difficulty": "B+",
+          "number": "213",
+          "is_representative": false,
+          "body": "광섬유 줄을 한 팀에게 6 m씩 나누어 주면 8팀에게 나누어 주고 2.4 m가 남습니다. 이 광섬유 줄과 길이가 같은 구리선을 한 팀에게 4.5 m씩 나누어 주려고 합니다. **구리선을 몇 팀까지 나누어 줄 수 있고, 남는 구리선은 몇 m**인지 각각 구하시오.",
+          "answer_slot": "[          ,          ]",
+          "expected_answer": "11팀, 0.9 m"
+        }
+      ],
+      "concept_box": {
+        "type_code": "유형 043",
+        "type_title": "잘못된 계산",
+        "cross_refs": [
+          "047쪽 2-3",
+          "049쪽 2-5"
+        ],
+        "bullet": "54 ÷ 3.6의 계산에서 잘못된 곳을 찾아 바르게 계산하기",
+        "wrong_div": {
+          "divisor": "3.6",
+          "dividend": "54",
+          "quotient": "1.5",
+          "steps": [
+            "36",
+            "180",
+            "180",
+            "0"
+          ]
+        },
+        "rule": "몫의 소수점은 나누어지는 수의 옮긴 소수점의 위치에 맞추어 찍습니다.",
+        "correct_div": {
+          "divisor": "3.6",
+          "dividend": "54",
+          "quotient": "15",
+          "steps": [
+            "36",
+            "180",
+            "180",
+            "0"
+          ]
+        }
+      },
+      "right_problems": [
+        {
+          "difficulty": "B0",
+          "number": "214",
+          "is_representative": true,
+          "body": "계산이 잘못된 곳을 찾아 **바르게 계산**해 보시오.",
+          "wrong_div": {
+            "divisor": "7.5",
+            "dividend": "180",
+            "quotient": "2.4",
+            "steps": [
+              "150",
+              "300",
+              "300",
+              "0"
+            ]
+          },
+          "prompt_div": {
+            "divisor": "7.5",
+            "dividend": "180"
+          },
+          "expected_answer": "몫 24"
+        },
+        {
+          "difficulty": "B0",
+          "number": "215",
+          "is_representative": false,
+          "body": "달 암석 표본 29.4 kg을 한 상자에 7 kg씩 나누어 담을 때 나누어 담을 수 있는 상자 수와 남는 표본의 무게를 구하기 위해 다음과 같이 계산했습니다. 계산이 잘못된 곳을 찾아 **바르게 계산**해 보시오.",
+          "wrong_div": {
+            "divisor": "7",
+            "dividend": "29.4",
+            "quotient": "4.2",
+            "steps": [
+              "28",
+              "14",
+              "14",
+              "0"
+            ]
+          },
+          "wrong_labels": [
+            "상자 수: 4상자",
+            "남는 표본의 무게: 0.2 kg"
+          ],
+          "prompt_div": {
+            "divisor": "7",
+            "dividend": "29.4"
+          },
+          "prompt_labels": [
+            "상자 수 [          ]",
+            "남는 표본의 무게",
+            "[          ]"
+          ],
+          "expected_answer": "4상자, 1.4 kg"
+        }
+      ]
+    }
+  ]
+}

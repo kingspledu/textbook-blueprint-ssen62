@@ -1,0 +1,66 @@
+{
+  "unit_id": "UNIT_002",
+  "unit_title": "2. 소수의 나눗셈",
+  "pedagogical_flow_on_pages_55_56": [
+    {
+      "order": 1,
+      "page": 55,
+      "type": "유형 041 응용",
+      "problems": [
+        207,
+        208
+      ],
+      "progression": "단일 실생활 비례(B0) → 다중 단위 환산 표·전자우편(B+)"
+    },
+    {
+      "order": 2,
+      "page": 55,
+      "type": "유형 042 도입",
+      "problems": [
+        209,
+        210
+      ],
+      "progression": "개념(뺄셈식+세로셈) → 대표 문제(몫+나머지, B0) → 나머지만 묻기(B0)"
+    },
+    {
+      "order": 3,
+      "page": 56,
+      "type": "유형 042 심화",
+      "problems": [
+        211,
+        212,
+        213
+      ],
+      "progression": "올림 해석(B0) → 부족한 양 구하기(B+) → 역산 후 재분배 복합문항(B+)"
+    },
+    {
+      "order": 4,
+      "page": 56,
+      "type": "유형 043 오류분석",
+      "problems": [
+        214,
+        215
+      ],
+      "progression": "개념(소수점 위치 오류) → 대표 문제(몫의 소수점 오류 수정, B0) → 실생활 나머지 해석 오류 수정(B0)"
+    }
+  ],
+  "fixed_counts": {
+    "PAGE_055": {
+      "total_problems": 4,
+      "concept_boxes": 1,
+      "B0_count": 3,
+      "Bplus_count": 1,
+      "representative_count": 1,
+      "tables": 1,
+      "ui_cards": 1
+    },
+    "PAGE_056": {
+      "total_problems": 5,
+      "concept_boxes": 1,
+      "B0_count": 3,
+      "Bplus_count": 2,
+      "representative_count": 1,
+      "error_fix_workspaces": 2
+    }
+  }
+}

@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEXTBOOK BLUEPRINT — 쎈 초등수학 6-2 (55–56쪽)</title>
+  <link rel="stylesheet" href="templates/styles/blueprint-page.css" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --sidebar: #0f172a;
+      --sidebar-hover: #1e293b;
+      --accent: #58857f;
+      --accent-bright: #85c666;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Sidebar */
+    .sidebar {
+      width: 260px;
+      background: var(--sidebar);
+      color: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0; bottom: 0; left: 0;
+      overflow-y: auto;
+      z-index: 20;
+    }
+    .brand {
+      padding: 20px 18px 16px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .brand-tag {
+      display: inline-block;
+      background: var(--accent-bright);
+      color: #0f172a;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .brand h1 { font-size: 16px; font-weight: 800; color: #ffffff; line-height: 1.3; }
+    .brand p { font-size: 12px; color: #94a3b8; margin-top: 3px; }
+    .nav { padding: 10px 8px; display: flex; flex-direction: column; gap: 2px; }
+    .nav button {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      color: #cbd5e1;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav button:hover { background: var(--sidebar-hover); color: #ffffff; }
+    .nav button.active { background: var(--accent); color: #ffffff; font-weight: 700; }
+    .nav .num {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.7;
+      width: 20px;
+    }
+    /* Main */
+    .main {
+      margin-left: 260px;
+      flex: 1;
+      padding: 28px 34px 60px;
+      max-width: calc(100vw - 260px);
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    .sec-header { margin-bottom: 22px; }
+    .sec-header h2 { font-size: 24px; font-weight: 800; color: var(--text); }
+    .sec-header p { font-size: 14px; color: var(--muted); margin-top: 4px; }
+    /* Cards & Grids */
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .kpi .label { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .kpi .value { font-size: 26px; font-weight: 800; color: var(--accent); margin-top: 4px; }
+    .kpi .sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .card h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 1100px) { .grid-2 { grid-template-columns: 1fr; } }
+    /* Tables */
+    table.ui-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.ui-table th, table.ui-table td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    table.ui-table th { background: #f1f5f9; font-weight: 700; color: #334155; }
+    /* Buttons & Inputs */
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: #ffffff; color: var(--text); font-size: 13px; font-weight: 600;
+      font-family: inherit; cursor: pointer;
+    }
+    .btn:hover { background: #f1f5f9; }
+    .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-primary:hover { background: #466d68; }
+    .input {
+      padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px;
+      font-size: 13px; font-family: inherit; width: 100%;
+    }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    /* JSON viewer */
+    pre.json-view {
+      background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 10px;
+      font-family: Consolas, 'Courier New', monospace; font-size: 12px; line-height: 1.55;
+      max-height: 560px; overflow: auto; white-space: pre-wrap; word-break: break-word;
+    }
+    /* Blueprint Overlay */
+    .bp-canvas-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 560px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .bp-canvas-wrap img { width: 100%; display: block; }
+    .bp-box {
+      position: absolute;
+      border: 1.5px solid rgba(88, 133, 127, 0.85);
+      background: rgba(133, 198, 102, 0.14);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .bp-box:hover, .bp-box.selected {
+      background: rgba(240, 137, 107, 0.28);
+      border-color: #d9536f;
+      z-index: 5;
+    }
+    .bp-box-label {
+      position: absolute; top: 0; left: 0;
+      background: #0f172a; color: #ffffff;
+      font-size: 9px; padding: 1px 4px; font-weight: 700;
+      pointer-events: none;
+    }
+    /* Color Swatches */
+    .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+    .swatch {
+      border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
+      background: #fff; cursor: pointer;
+    }
+    .swatch-color { height: 54px; }
+    .swatch-info { padding: 8px 10px; font-size: 12px; }
+    .swatch-info .hex { font-family: Consolas, monospace; font-weight: 700; }
+    /* Badges */
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 11px; font-weight: 700;
+    }
+    .pill-pass { background: #dcfce7; color: #166534; }
+    .pill-fail { background: #fee2e2; color: #991b1b; }
+    .pill-info { background: #e0f2fe; color: #075985; }
+    /* Live Preview Scaling */
+    .preview-stage {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: flex-start;
+    }
+    .preview-pane {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .preview-pane-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #334155;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .a4-scale-frame {
+      width: 476px; /* 210mm * 0.6 scale */
+      height: 673px; /* 297mm * 0.6 scale */
+      overflow: hidden;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+    }
+    .a4-scale-frame > .tb-page-sheet {
+      transform: scale(0.6);
+      box-shadow: none;
+      border: none;
+    }
+    .a4-scale-frame > img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-tag">TEXTBOOK BLUEPRINT</span>
+      <h1>쎈 초등수학 6-2</h1>
+      <p>Pages 055–056 AI 레퍼런스 시스템</p>
+    </div>
+    <nav class="nav" id="nav-menu">
+      <button class="active" data-sec="sec-01"><span class="num">01</span>Overview</button>
+      <button data-sec="sec-02"><span class="num">02</span>Original Textbook</button>
+      <button data-sec="sec-03"><span class="num">03</span>JSON Reference</button>
+      <button data-sec="sec-04"><span class="num">04</span>Book Architecture</button>
+      <button data-sec="sec-05"><span class="num">05</span>Page Blueprint</button>
+      <button data-sec="sec-06"><span class="num">06</span>Design System</button>
+      <button data-sec="sec-07"><span class="num">07</span>Component Library</button>
+      <button data-sec="sec-08"><span class="num">08</span>Learning Structure</button>
+      <button data-sec="sec-09"><span class="num">09</span>Content Gen Rules</button>
+      <button data-sec="sec-10"><span class="num">10</span>AI Instructions</button>
+      <button data-sec="sec-11"><span class="num">11</span>Live Preview</button>
+      <button data-sec="sec-12"><span class="num">12</span>Validation</button>
+      <button data-sec="sec-13"><span class="num">13</span>Export</button>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <!-- 01. OVERVIEW -->
+    <section id="sec-01" class="section active">
+      <div class="sec-header">
+        <h2>01. Overview — 프로젝트 개요 및 분석 현황</h2>
+        <p>원본 PDF <code>쎈 초등수학 6-2.pdf</code>의 55–56쪽을 역설계하여 원문 JSON·메타구조·디자인 시스템·동일 판본 렌더링 엔진으로 통합했습니다.</p>
+      </div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <div class="card">
+        <h3>바로 열기 — 재현 판본 · 변형 문항 · 풀이 레퍼런스</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="btn btn-primary" href="reproduced_pages_55_56.html" target="_blank">원본 재현 HTML (55–56쪽)</a>
+          <a class="btn" href="reproduced_pages_55_56.pdf" target="_blank">원본 재현 PDF</a>
+          <a class="btn btn-primary" href="variant_pages_55_56.html" target="_blank">변형 문항 HTML (55–56쪽)</a>
+          <a class="btn" href="variant_pages_55_56.pdf" target="_blank">변형 문항 PDF</a>
+          <a class="btn" href="variant_answer_key.md" target="_blank">변형 문항 정답 및 풀이 (.md)</a>
+          <a class="btn" href="ai-reference/AI_MASTER_REFERENCE.md" target="_blank">AI Master Reference (.md)</a>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>원본 PDF 기본 정보</h3>
+          <table class="ui-table" id="meta-table"></table>
+        </div>
+        <div class="card">
+          <h3>구축 완료 데이터 아카이브</h3>
+          <table class="ui-table">
+            <thead><tr><th>영역</th><th>산출물</th><th>상태</th></tr></thead>
+            <tbody>
+              <tr><td>원본 원문 JSON</td><td><code>original_textbook_master.json</code>, <code>page_055.json</code>, <code>page_056.json</code>, <code>unit_002.json</code>, <code>text_index.json</code></td><td><span class="pill pill-pass">완료</span></td></tr>
+              <tr><td>메타구조 JSON</td><td><code>book_architecture.json</code>, <code>page_templates.json</code>, <code>component_tree.json</code>, <code>dependency_map.json</code></td><td><span class="pill pill-pass">완료</span></td></tr>
+              <tr><td>디자인 시스템</td><td><code>colors.json</code>, <code>typography.json</code>, <code>grid_system.json</code>, <code>design_tokens.json</code>, <code>styles.json</code></td><td><span class="pill pill-pass">완료</span></td></tr>
+              <tr><td>학습·생성 규칙</td><td><code>learning_structure.json</code>, <code>vocabulary_rules.json</code>, <code>sentence_rules.json</code>, <code>exercise_patterns.json</code></td><td><span class="pill pill-pass">완료</span></td></tr>
+              <tr><td>AI 레퍼런스 문서</td><td><code>ai-reference/*.md</code> (6종)</td><td><span class="pill pill-pass">완료</span></td></tr>
+              <tr><td>렌더링·검증 엔진</td><td><code>engine/renderer.js</code>, <code>engine/validator.js</code>, <code>templates/styles/blueprint-page.css</code></td><td><span class="pill pill-pass">완료</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ORIGINAL TEXTBOOK -->
+    <section id="sec-02" class="section">
+      <div class="sec-header">
+        <h2>02. Original Textbook — 원본 페이지 및 전수 텍스트 검색</h2>
+        <p>55–56쪽의 모든 텍스트 블록(41건)을 원문 그대로 보존하고 실시간 검색·대조합니다.</p>
+      </div>
+      <div class="card">
+        <div class="toolbar">
+          <input id="orig-search" class="input" style="max-width:360px" placeholder="원문 검색 (예: 천둥소리, 양파, 138.6, 잘못된 곳)..." />
+          <button class="btn" onclick="filterOrig('ALL')">전체 (41)</button>
+          <button class="btn" onclick="filterOrig('PAGE_055')">55쪽 (20)</button>
+          <button class="btn" onclick="filterOrig('PAGE_056')">56쪽 (21)</button>
+        </div>
+        <table class="ui-table">
+          <thead><tr><th style="width:110px">Block ID</th><th style="width:70px">쪽</th><th style="width:150px">컴포넌트</th><th>원문 텍스트 (Verbatim)</th><th style="width:115px">좌표 (mm)</th></tr></thead>
+          <tbody id="orig-table-body"></tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>추출된 원본 이미지 에셋</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;">
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:6px;">ASSET_P055_TABLE (208번 단위표)</div>
+            <img src="assets/images/p055_unit_table.png" style="max-width:340px;border:1px solid #cbd5e1;border-radius:6px;" />
+          </div>
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:6px;">ASSET_P055_EMAIL (208번 전자우편 UI)</div>
+            <img src="assets/images/p055_email_ui.png" style="max-width:260px;border:1px solid #cbd5e1;border-radius:6px;" />
+          </div>
+          <div>
+            <div style="font-size:12px;font-weight:700;margin-bottom:6px;">ASSET_P056_STAGE_ICON (56쪽 B단계 헤더)</div>
+            <img src="assets/icons/p056_b_stage_header.png" style="max-width:220px;border:1px solid #cbd5e1;border-radius:6px;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. JSON REFERENCE -->
+    <section id="sec-03" class="section">
+      <div class="sec-header">
+        <h2>03. JSON Reference — 구조화 데이터 열람·업로드·다운로드</h2>
+        <p>통합 원문·페이지별·메타구조·디자인·신규 에디션 JSON을 열람하거나 커스텀 신규 에디션 JSON을 업로드해 즉시 렌더링할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <div class="toolbar">
+          <select id="json-selector" class="input" style="max-width:320px"></select>
+          <button class="btn btn-primary" onclick="downloadCurrentJson()">현재 JSON 다운로드</button>
+          <label class="btn" style="cursor:pointer;">
+            신규 에디션 JSON 업로드
+            <input type="file" id="json-upload" accept=".json" style="display:none" />
+          </label>
+          <span id="upload-status" style="font-size:12px;color:var(--accent);font-weight:600;"></span>
+        </div>
+        <pre class="json-view" id="json-viewer"></pre>
+      </div>
+    </section>
+
+    <!-- 04. BOOK ARCHITECTURE -->
+    <section id="sec-04" class="section">
+      <div class="sec-header">
+        <h2>04. Book Architecture — 교재 거시 구조 및 교차 연결</h2>
+        <p>쎈 초등수학 A/B/C 단계 체계와 55–56쪽 스프레드의 단원·유형 전개 관계입니다.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>페이지 패턴 (55쪽 Recto / 56쪽 Verso)</h3>
+          <div id="arch-pages"></div>
+        </div>
+        <div class="card">
+          <h3>교차 페이지 의존성 맵 (Dependency Map)</h3>
+          <table class="ui-table" id="dep-table"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. PAGE BLUEPRINT -->
+    <section id="sec-05" class="section">
+      <div class="sec-header">
+        <h2>05. Page Blueprint — 인터랙티브 mm 좌표 설계도</h2>
+        <p>원본 스캔 위에 실측 mm 좌표 텍스트 블록을 오버레이했습니다. 각 영역을 클릭하면 슬롯·스타일·원문 명세를 확인할 수 있습니다.</p>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-primary" onclick="renderBlueprint('PAGE_055')">PAGE_055 (홀수쪽)</button>
+        <button class="btn" onclick="renderBlueprint('PAGE_056')">PAGE_056 (짝수쪽)</button>
+        <label style="font-size:13px;display:flex;align-items:center;gap:6px;">
+          <input type="checkbox" id="bp-toggle" checked onchange="toggleBpOverlay()" /> 좌표 오버레이 표시
+        </label>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="bp-canvas-wrap" id="bp-canvas"></div>
+        </div>
+        <div class="card">
+          <h3>선택된 블록 설계 명세</h3>
+          <div id="bp-detail" style="font-size:13px;color:var(--muted);">좌측 페이지 설계도에서 초록색 블록을 클릭하세요.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. DESIGN SYSTEM -->
+    <section id="sec-06" class="section">
+      <div class="sec-header">
+        <h2>06. Design System — 실측 색상·타이포그래피·2단 그리드</h2>
+        <p>300 DPI 스캔 이미지에서 직접 샘플링한 HEX 컬러 토큰(클릭 시 복사)과 판면 규격입니다.</p>
+      </div>
+      <div class="card">
+        <h3>실측 컬러 팔레트</h3>
+        <div class="swatch-grid" id="swatch-grid"></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>타이포그래피 스케일</h3>
+          <table class="ui-table" id="typo-table"></table>
+        </div>
+        <div class="card">
+          <h3>2단 그리드 및 여백 규격 (mm)</h3>
+          <pre class="json-view" id="grid-view" style="max-height:360px"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. COMPONENT LIBRARY -->
+    <section id="sec-07" class="section">
+      <div class="sec-header">
+        <h2>07. Component Library — 반복 컴포넌트 고정/가변 명세</h2>
+        <p>55–56쪽에서 추출한 6종 핵심 교재 컴포넌트의 고정 속성과 교체 가능한 가변 슬롯입니다.</p>
+      </div>
+      <div id="comp-list"></div>
+    </section>
+
+    <!-- 08. LEARNING STRUCTURE -->
+    <section id="sec-08" class="section">
+      <div class="sec-header">
+        <h2>08. Learning Structure — 교육적 전개 및 난이도 구조</h2>
+        <p>단원 <code>2. 소수의 나눗셈</code> 내 유형 041 → 042 → 043의 스캐폴딩 흐름입니다.</p>
+      </div>
+      <div class="card">
+        <h3>학습 전개 단계</h3>
+        <table class="ui-table" id="learn-table"></table>
+      </div>
+      <div class="card">
+        <h3>단원 학습 목표</h3>
+        <ul id="learn-objs" style="padding-left:20px;line-height:1.9;font-size:14px;"></ul>
+      </div>
+    </section>
+
+    <!-- 09. CONTENT GENERATION RULES -->
+    <section id="sec-09" class="section">
+      <div class="sec-header">
+        <h2>09. Content Generation Rules — 신규 교재 콘텐츠 교체 규칙</h2>
+        <p>고정 요소를 침범하지 않고 9개 문항 슬롯을 새 주제로 교체하기 위한 패턴·표기·글자 수 규칙입니다.</p>
+      </div>
+      <div class="card">
+        <h3>9개 문항 슬롯별 수학 패턴</h3>
+        <table class="ui-table" id="pattern-table"></table>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>어휘·단위 표기 규칙</h3>
+          <pre class="json-view" id="vocab-view" style="max-height:280px"></pre>
+        </div>
+        <div class="card">
+          <h3>문장 스타일 및 글자 수 상한</h3>
+          <pre class="json-view" id="sent-view" style="max-height:280px"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. AI INSTRUCTIONS -->
+    <section id="sec-10" class="section">
+      <div class="sec-header">
+        <h2>10. AI Instructions — AI 독립 재현용 마스터 지침</h2>
+        <p>원본 PDF 없이 다른 AI에게 이 지침과 JSON 데이터만 제공하면 동일한 판본 규격의 신규 페이지를 생성할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <div class="toolbar">
+          <button class="btn btn-primary" onclick="copyAiPrompt()">AI 독립 재현 프롬프트 복사</button>
+          <span id="copy-status" style="font-size:12px;color:var(--accent);font-weight:700;"></span>
+        </div>
+        <pre class="json-view" id="ai-prompt-box" style="max-height:520px"></pre>
+      </div>
+    </section>
+
+    <!-- 11. LIVE PREVIEW -->
+    <section id="sec-11" class="section">
+      <div class="sec-header">
+        <h2>11. Live Preview — 원본 스캔 vs 동일 판본 렌더링 vs 신규 테마 비교</h2>
+        <p>동일한 HTML/CSS A4 렌더링 엔진으로 원문 재현본과 신규 테마("우주 탐사와 과학 실험")를 나란히 비교하고 PDF로 출력합니다.</p>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="btn-prev-55" onclick="setPreviewPage(55)">55쪽 비교</button>
+        <button class="btn" id="btn-prev-56" onclick="setPreviewPage(56)">56쪽 비교</button>
+        <button class="btn" onclick="window.print()">현재 렌더링 페이지 PDF 인쇄</button>
+      </div>
+      <div class="preview-stage" id="preview-stage"></div>
+    </section>
+
+    <!-- 12. VALIDATION -->
+    <section id="sec-12" class="section">
+      <div class="sec-header">
+        <h2>12. Validation — 판본 재현 및 JSON 무결성 자동 검증</h2>
+        <p><code>engine/validator.js</code>가 구조·좌표·스타일·신규 판본 슬롯 정합성을 자동 검증합니다.</p>
+      </div>
+      <div class="kpi-grid" id="val-summary"></div>
+      <div class="card">
+        <table class="ui-table">
+          <thead><tr><th>카테고리</th><th>검증 항목</th><th>결과</th><th>세부 내역</th></tr></thead>
+          <tbody id="val-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 13. EXPORT -->
+    <section id="sec-13" class="section">
+      <div class="sec-header">
+        <h2>13. Export — 데이터 패키지 다운로드 및 PDF 출력</h2>
+        <p>원문 통합 JSON, 페이지별 JSON, 메타구조 JSON, 신규 에디션 JSON을 즉시 내려받을 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <button class="btn btn-primary" onclick="downloadNamed('original_textbook_master.json', DATA.original_master)">original_textbook_master.json</button>
+          <button class="btn" onclick="downloadNamed('page_055.json', DATA.pages.PAGE_055)">page_055.json</button>
+          <button class="btn" onclick="downloadNamed('page_056.json', DATA.pages.PAGE_056)">page_056.json</button>
+          <button class="btn" onclick="downloadNamed('design_tokens.json', DATA.design_tokens)">design_tokens.json</button>
+          <button class="btn" onclick="downloadNamed('page_templates.json', DATA.page_templates)">page_templates.json</button>
+          <button class="btn" onclick="downloadNamed('sample_new_edition.json', currentNewEdition)">sample_new_edition.json</button>
+          <button class="btn" onclick="downloadNamed('textbook_blueprint_all_bundle.json', DATA)">전체 통합 번들 JSON</button>
+          <a class="btn" href="reproduced_pages_55_56.pdf" target="_blank">원본 재현 PDF</a>
+          <a class="btn" href="variant_pages_55_56.pdf" target="_blank">변형 문항 PDF</a>
+          <a class="btn" href="variant_answer_key.md" target="_blank">변형 문항 정답·풀이</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/bundle.js"></script>
+  <script src="engine/renderer.js"></script>
+  <script src="engine/validator.js"></script>
+  <script>
+    const DATA = window.BLUEPRINT_DATA;
+    let currentNewEdition = DATA.sample_new_edition;
+    let currentOrigFilter = 'ALL';
+    let currentPreviewPage = 55;
+
+    // Navigation
+    document.querySelectorAll('#nav-menu button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#nav-menu button').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.section').forEach((s) => s.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.sec).classList.add('active');
+      });
+    });
+
+    // 01. Overview
+    function initOverview() {
+      const kpis = [
+        { label: '분석 대상 페이지', value: '2쪽', sub: 'PAGE_055, PAGE_056 (전체 182쪽 중)' },
+        { label: '전수 추출 텍스트 블록', value: `${DATA.text_index.total_indexed_blocks}개`, sub: '55쪽 20개 / 56쪽 21개' },
+        { label: '문항 및 유형 구성', value: '9문항 · 2유형', sub: 'B0 6개, B+ 3개 (대표 2개)' },
+        { label: '실측 디자인 토큰', value: '18색 · A4', sub: '209.9 × 297.0 mm (300 DPI)' }
+      ];
+      document.getElementById('kpi-grid').innerHTML = kpis
+        .map((k) => `<div class="kpi"><div class="label">${k.label}</div><div class="value">${k.value}</div><div class="sub">${k.sub}</div></div>`)
+        .join('');
+
+      const m = DATA.book_metadata;
+      const rows = [
+        ['교재명', `${m.book_title} (${m.publisher})`],
+        ['단원 / 단계', `${m.scope.unit_title} / ${m.scope.stage}`],
+        ['원본 PDF', `${m.source.file_name} (${m.source.total_pages_in_pdf}쪽)`],
+        ['용지 규격', `${m.source.standard_paper} (${m.source.pdf_points.width}×${m.source.pdf_points.height} pt)`],
+        ['스캔 여부', `스캔 PDF (${m.source.scan_dpi} DPI, 내장 텍스트 0건 → 시각 전수 추출)`],
+        ['쪽번호 오프셋', `PDF 55쪽 = 인쇄 055쪽 / PDF 56쪽 = 인쇄 056쪽 (Offset 0)`]
+      ];
+      document.getElementById('meta-table').innerHTML = rows.map(([k, v]) => `<tr><th style="width:130px">${k}</th><td>${v}</td></tr>`).join('');
+    }
+
+    // 02. Original Textbook
+    function renderOrigTable() {
+      const q = document.getElementById('orig-search').value.trim().toLowerCase();
+      const all = DATA.original_master.pages.flatMap((p) =>
+        p.text_blocks.map((b) => ({ ...b, page_id: p.page_id, page_number: p.page_number }))
+      );
+      const filtered = all.filter((b) => {
+        if (currentOrigFilter !== 'ALL' && b.page_id !== currentOrigFilter) return false;
+        if (!q) return true;
+        return (
+          b.original_text.toLowerCase().includes(q) ||
+          b.block_id.toLowerCase().includes(q) ||
+          b.component_type.toLowerCase().includes(q)
+        );
+      });
+      document.getElementById('orig-table-body').innerHTML = filtered
+        .map(
+          (b) => `
+          <tr>
+            <td><code>${b.block_id}</code></td>
+            <td><strong>${b.page_number}쪽</strong></td>
+            <td><span class="pill pill-info">${b.component_type}</span></td>
+            <td style="white-space:pre-wrap;">${b.original_text}</td>
+            <td><code>x:${b.position.x} y:${b.position.y}<br>${b.position.width}×${b.position.height}</code></td>
+          </tr>`
+        )
+        .join('');
+    }
+    function filterOrig(f) { currentOrigFilter = f; renderOrigTable(); }
+    document.getElementById('orig-search').addEventListener('input', renderOrigTable);
+
+    // 03. JSON Reference
+    const jsonMap = {
+      'original/original_textbook_master.json': () => DATA.original_master,
+      'original/pages/page_055.json': () => DATA.pages.PAGE_055,
+      'original/pages/page_056.json': () => DATA.pages.PAGE_056,
+      'original/units/unit_002.json': () => DATA.unit_002,
+      'original/text_index.json': () => DATA.text_index,
+      'architecture/book_architecture.json': () => DATA.book_architecture,
+      'architecture/page_templates.json': () => DATA.page_templates,
+      'design/design_tokens.json': () => DATA.design_tokens,
+      'design/typography.json': () => DATA.typography,
+      'design/grid_system.json': () => DATA.grid_system,
+      'components/components.json': () => DATA.components,
+      'learning/learning_structure.json': () => DATA.learning_structure,
+      'learning/exercise_patterns.json': () => DATA.exercise_patterns,
+      'schemas/original_textbook.schema.json': () => DATA.schemas.original_textbook,
+      'sample_new_edition.json': () => currentNewEdition
+    };
+    function initJsonRef() {
+      const sel = document.getElementById('json-selector');
+      sel.innerHTML = Object.keys(jsonMap).map((k) => `<option value="${k}">${k}</option>`).join('');
+      const show = () => {
+        document.getElementById('json-viewer').textContent = JSON.stringify(jsonMap[sel.value](), null, 2);
+      };
+      sel.addEventListener('change', show);
+      show();
+
+      document.getElementById('json-upload').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (parsed.pages && parsed.pages.length === 2 && parsed.pages[0].left_problems) {
+              currentNewEdition = parsed;
+              sel.value = 'sample_new_edition.json';
+              show();
+              renderPreview();
+              document.getElementById('upload-status').textContent = `업로드 완료: ${file.name} (Live Preview 반영됨)`;
+            } else {
+              document.getElementById('json-viewer').textContent = JSON.stringify(parsed, null, 2);
+              document.getElementById('upload-status').textContent = `유효한 JSON 로드됨: ${file.name}`;
+            }
+          } catch (err) {
+            document.getElementById('upload-status').textContent = `JSON 파싱 오류: ${err.message}`;
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+      });
+    }
+    function downloadNamed(filename, obj) {
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename; a.click();
+      URL.revokeObjectURL(url);
+    }
+    function downloadCurrentJson() {
+      const key = document.getElementById('json-selector').value;
+      downloadNamed(key.split('/').pop(), jsonMap[key]());
+    }
+
+    // 04. Architecture
+    function initArchitecture() {
+      document.getElementById('arch-pages').innerHTML = DATA.book_architecture.page_pattern_in_scope
+        .map(
+          (p) => `
+          <div style="border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:12px;">
+            <div style="font-weight:800;color:var(--accent);margin-bottom:6px;">${p.page_id} (${p.side})</div>
+            <div style="font-size:13px;line-height:1.7;">
+              <div><strong>좌단:</strong> ${p.left_column_slots.join(' → ')}</div>
+              <div><strong>우단:</strong> ${p.right_column_slots.join(' → ')}</div>
+              <div><strong>푸터:</strong> ${p.footer}</div>
+            </div>
+          </div>`
+        )
+        .join('');
+
+      document.getElementById('dep-table').innerHTML =
+        '<thead><tr><th>출발</th><th>대상</th><th>관계</th></tr></thead><tbody>' +
+        DATA.dependency_map.cross_page_links
+          .map((l) => `<tr><td><code>${l.from}</code></td><td><code>${l.to}</code></td><td>${l.label}</td></tr>`)
+          .join('') +
+        '</tbody>';
+    }
+
+    // 05. Interactive Page Blueprint
+    function renderBlueprint(pageId) {
+      const page = DATA.pages[pageId];
+      const imgPath = pageId === 'PAGE_055' ? 'assets/original_pages/pdf_page_055.png' : 'assets/original_pages/pdf_page_056.png';
+      const boxes = page.text_blocks
+        .map((b) => {
+          const left = (b.position.x / 210) * 100;
+          const top = (b.position.y / 297) * 100;
+          const width = (b.position.width / 210) * 100;
+          const height = (b.position.height / 297) * 100;
+          return `<div class="bp-box" data-block="${b.block_id}" style="left:${left}%;top:${top}%;width:${width}%;height:${height}%;" onclick="selectBpBlock('${pageId}','${b.block_id}')"><span class="bp-box-label">${b.block_id.slice(-3)}</span></div>`;
+        })
+        .join('');
+      document.getElementById('bp-canvas').innerHTML = `<img src="${imgPath}" alt="${pageId}" />${boxes}`;
+      toggleBpOverlay();
+      selectBpBlock(pageId, page.text_blocks[0].block_id);
+    }
+    function toggleBpOverlay() {
+      const show = document.getElementById('bp-toggle').checked;
+      document.querySelectorAll('.bp-box').forEach((el) => (el.style.display = show ? 'block' : 'none'));
+    }
+    function selectBpBlock(pageId, blockId) {
+      document.querySelectorAll('.bp-box').forEach((el) => el.classList.toggle('selected', el.dataset.block === blockId));
+      const b = DATA.pages[pageId].text_blocks.find((x) => x.block_id === blockId);
+      document.getElementById('bp-detail').innerHTML = `
+        <table class="ui-table">
+          <tr><th style="width:120px">Block ID</th><td><code>${b.block_id}</code></td></tr>
+          <tr><th>Slot ID</th><td><code>${b.slot_id}</code></td></tr>
+          <tr><th>Component</th><td><code>${b.component_type}</code></td></tr>
+          <tr><th>Style ID</th><td><code>${b.style_id}</code></td></tr>
+          <tr><th>좌표 (mm)</th><td>x=${b.position.x}, y=${b.position.y}, w=${b.position.width}, h=${b.position.height}</td></tr>
+          <tr><th>원문</th><td style="white-space:pre-wrap;font-weight:600;color:#0f172a;">${b.original_text}</td></tr>
+        </table>
+      `;
+    }
+
+    // 06. Design System
+    function initDesign() {
+      const swatches = [];
+      Object.entries(DATA.colors).forEach(([group, map]) => {
+        Object.entries(map).forEach(([name, hex]) => swatches.push({ group, name, hex }));
+      });
+      document.getElementById('swatch-grid').innerHTML = swatches
+        .map(
+          (s) => `
+          <div class="swatch" onclick="navigator.clipboard && navigator.clipboard.writeText('${s.hex}')">
+            <div class="swatch-color" style="background:${s.hex};border-bottom:1px solid #e2e8f0;"></div>
+            <div class="swatch-info">
+              <div class="hex">${s.hex}</div>
+              <div style="color:var(--muted);font-size:11px;">${s.group}.${s.name}</div>
+            </div>
+          </div>`
+        )
+        .join('');
+
+      document.getElementById('typo-table').innerHTML =
+        '<thead><tr><th>역할</th><th>크기</th><th>굵기</th><th>행간</th></tr></thead><tbody>' +
+        Object.entries(DATA.typography.scale)
+          .map(([k, v]) => `<tr><td><code>${k}</code></td><td>${v.size_pt} pt</td><td>${v.weight}</td><td>${v.line_height}</td></tr>`)
+          .join('') +
+        '</tbody>';
+
+      document.getElementById('grid-view').textContent = JSON.stringify(DATA.grid_system, null, 2);
+    }
+
+    // 07. Components
+    function initComponents() {
+      document.getElementById('comp-list').innerHTML = DATA.components.components
+        .map(
+          (c) => `
+          <div class="card">
+            <h3>${c.name} <code style="font-size:12px;color:var(--accent);">${c.component_type}</code></h3>
+            <div class="grid-2" style="font-size:13px;">
+              <div><strong>고정 속성 (변경 금지):</strong><ul style="padding-left:18px;margin-top:6px;line-height:1.7;">${c.fixed_properties.map((x) => `<li>${x}</li>`).join('')}</ul></div>
+              <div><strong>가변 슬롯 (신규 교체):</strong><ul style="padding-left:18px;margin-top:6px;line-height:1.7;">${c.variable_slots.map((x) => `<li><code>${x}</code></li>`).join('')}</ul></div>
+            </div>
+          </div>`
+        )
+        .join('');
+    }
+
+    // 08. Learning Structure
+    function initLearning() {
+      document.getElementById('learn-table').innerHTML =
+        '<thead><tr><th>순서</th><th>쪽</th><th>유형</th><th>문항</th><th>교육적 전개</th></tr></thead><tbody>' +
+        DATA.learning_structure.pedagogical_flow_on_pages_55_56
+          .map((f) => `<tr><td>${f.order}</td><td>${f.page}쪽</td><td><strong>${f.type}</strong></td><td>${f.problems.join(', ')}</td><td>${f.progression}</td></tr>`)
+          .join('') +
+        '</tbody>';
+      document.getElementById('learn-objs').innerHTML = DATA.unit_002.learning_objectives.map((o) => `<li>${o}</li>`).join('');
+    }
+
+    // 09. Content Generation Rules
+    function initRules() {
+      document.getElementById('pattern-table').innerHTML =
+        '<thead><tr><th>문항</th><th>패턴 ID</th><th>출제 구조</th><th>답안 슬롯</th></tr></thead><tbody>' +
+        DATA.exercise_patterns.patterns
+          .map((p) => `<tr><td><strong>${p.source_problem}번</strong></td><td><code>${p.pattern_id}</code></td><td>${p.structure}</td><td><code>${p.answer_slot}</code></td></tr>`)
+          .join('') +
+        '</tbody>';
+      document.getElementById('vocab-view').textContent = JSON.stringify(DATA.vocabulary_rules, null, 2);
+      document.getElementById('sent-view').textContent = JSON.stringify(DATA.sentence_rules, null, 2);
+    }
+
+    // 10. AI Instructions
+    const aiMasterPrompt = `[AI INDEPENDENT REPRODUCTION PROMPT — SSEN ELEM 6-2 (PAGES 055–056)]
+당신은 '쎈 초등수학 6-2' 55–56쪽과 동일한 판본 규격으로 신규 교재를 제작하는 교육 콘텐츠 엔지니어입니다.
+
+1. 고정 요소 (절대 변경 금지)
+- 페이지 수: 정확히 2쪽 (PAGE_055 홀수쪽 / PAGE_056 짝수쪽)
+- A4 2단 레이아웃, 중앙 구분선, 실측 디자인 토큰(#85C666, #58857F, #909380, #BA5D73, #F0896B, #BFDBFC)
+- PAGE_055: 좌단 2문항(B0 207, B+ 208[3열 단위표+UI카드]), 우단 개념박스(유형 042) + 2문항(B0 209 대표, B0 210)
+- PAGE_056: 좌단 B단계 헤더 + 3문항(B0 211, B+ 212, B+ 213), 우단 개념박스(유형 043) + 2문항(B0 214 대표, B0 215 오답수정)
+
+2. 가변 요소 (신규 생성)
+- 사용자가 지정한 새 주제(예: 우주 탐사, 요리, 친환경 에너지)에 맞춰 모든 소재·수치·표·UI 카드·세로셈을 새로 창작한다.
+- 단, 각 슬롯의 수학적 패턴(exercise_patterns.json)과 글자 수 상한(sentence_rules.json)을 엄수하며 모든 정답을 검산한다.
+
+3. 출력 형식
+- sample_new_edition.json과 동일한 JSON 스키마로 출력하여 engine/renderer.js에 즉시 주입 가능하도록 한다.`;
+
+    function initAiPrompt() {
+      document.getElementById('ai-prompt-box').textContent = aiMasterPrompt;
+    }
+    function copyAiPrompt() {
+      navigator.clipboard && navigator.clipboard.writeText(aiMasterPrompt);
+      document.getElementById('copy-status').textContent = '클립보드에 복사되었습니다!';
+    }
+
+    // 11. Live Preview
+    function setPreviewPage(pno) {
+      currentPreviewPage = pno;
+      document.getElementById('btn-prev-55').classList.toggle('btn-primary', pno === 55);
+      document.getElementById('btn-prev-56').classList.toggle('btn-primary', pno === 56);
+      renderPreview();
+    }
+    function renderPreview() {
+      const origModel = window.BlueprintRenderer.originalToRenderModel(DATA.original_master);
+      const is55 = currentPreviewPage === 55;
+      const origHtml = is55
+        ? window.BlueprintRenderer.renderPage55(origModel.pages[0])
+        : window.BlueprintRenderer.renderPage56(origModel.pages[1]);
+      const newHtml = is55
+        ? window.BlueprintRenderer.renderPage55(currentNewEdition.pages[0])
+        : window.BlueprintRenderer.renderPage56(currentNewEdition.pages[1]);
+      const scanSrc = is55 ? 'assets/original_pages/pdf_page_055.png' : 'assets/original_pages/pdf_page_056.png';
+
+      document.getElementById('preview-stage').innerHTML = `
+        <div class="preview-pane">
+          <div class="preview-pane-title"><span>① 원본 PDF 스캔 (${currentPreviewPage}쪽)</span><span class="pill pill-info">300 DPI</span></div>
+          <div class="a4-scale-frame"><img src="${scanSrc}" alt="Original ${currentPreviewPage}" /></div>
+        </div>
+        <div class="preview-pane">
+          <div class="preview-pane-title"><span>② 원문 JSON 재현 렌더링 (${currentPreviewPage}쪽)</span><span class="pill pill-pass">동일 판본</span></div>
+          <div class="a4-scale-frame">${origHtml}</div>
+        </div>
+        <div class="preview-pane tb-print-area">
+          <div class="preview-pane-title"><span>③ 신규 테마 적용 렌더링 (${currentNewEdition.edition_id})</span><span class="pill pill-pass">가변 콘텐츠</span></div>
+          <div class="a4-scale-frame">${newHtml}</div>
+        </div>
+      `;
+    }
+
+    // 12. Validation
+    function initValidation() {
+      const checks = window.BlueprintValidator.runAllChecks(DATA);
+      const passed = checks.filter((c) => c.pass).length;
+      document.getElementById('val-summary').innerHTML = `
+        <div class="kpi"><div class="label">전체 검증 항목</div><div class="value">${checks.length}건</div></div>
+        <div class="kpi"><div class="label">통과 (PASS)</div><div class="value" style="color:#16a34a;">${passed}건</div></div>
+        <div class="kpi"><div class="label">실패 (FAIL)</div><div class="value" style="color:${checks.length - passed ? '#dc2626' : '#16a34a'};">${checks.length - passed}건</div></div>
+      `;
+      document.getElementById('val-body').innerHTML = checks
+        .map(
+          (c) => `
+          <tr>
+            <td><strong>${c.category}</strong></td>
+            <td>${c.name}</td>
+            <td><span class="pill ${c.pass ? 'pill-pass' : 'pill-fail'}">${c.pass ? 'PASS' : 'FAIL'}</span></td>
+            <td>${c.detail}</td>
+          </tr>`
+        )
+        .join('');
+    }
+
+    // Boot
+    initOverview();
+    renderOrigTable();
+    initJsonRef();
+    initArchitecture();
+    renderBlueprint('PAGE_055');
+    initDesign();
+    initComponents();
+    initLearning();
+    initRules();
+    initAiPrompt();
+    renderPreview();
+    initValidation();
+  </script>
+</body>
+</html>

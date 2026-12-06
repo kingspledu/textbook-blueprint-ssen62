@@ -1,0 +1,67 @@
+{
+  "PAGE_055": {
+    "root": "TwoColumnPage(recto)",
+    "children": [
+      {
+        "id": "SEC_HEADER",
+        "components": [
+          "COMP_ANSWER_REF"
+        ]
+      },
+      {
+        "id": "SEC_LEFT_COL",
+        "components": [
+          "COMP_P055_PROB_207",
+          "COMP_P055_PROB_208(Table + EmailCard)"
+        ]
+      },
+      {
+        "id": "SEC_RIGHT_COL",
+        "components": [
+          "COMP_P055_TYPE_042(Method1 + Method2)",
+          "COMP_P055_PROB_209(대표)",
+          "COMP_P055_PROB_210"
+        ]
+      },
+      {
+        "id": "SEC_FOOTER",
+        "components": [
+          "COMP_FOOTER_RECTO"
+        ]
+      }
+    ]
+  },
+  "PAGE_056": {
+    "root": "TwoColumnPage(verso)",
+    "children": [
+      {
+        "id": "SEC_HEADER",
+        "components": [
+          "COMP_STAGE_HEADER"
+        ]
+      },
+      {
+        "id": "SEC_LEFT_COL",
+        "components": [
+          "COMP_P056_PROB_211",
+          "COMP_P056_PROB_212",
+          "COMP_P056_PROB_213"
+        ]
+      },
+      {
+        "id": "SEC_RIGHT_COL",
+        "components": [
+          "COMP_P056_TYPE_043(WrongBox + Rule + Fix)",
+          "COMP_P056_PROB_214(대표)",
+          "COMP_P056_PROB_215"
+        ]
+      },
+      {
+        "id": "SEC_FOOTER",
+        "components": [
+          "COMP_FOOTER_VERSO"
+        ]
+      }
+    ]
+  }
+}

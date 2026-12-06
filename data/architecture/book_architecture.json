@@ -1,0 +1,61 @@
+{
+  "book_id": "SSEN_ELEM_6_2",
+  "book_title": "쎈 초등수학 6-2",
+  "total_pages_in_book": 182,
+  "analyzed_pages": [
+    55,
+    56
+  ],
+  "stage_system": [
+    {
+      "stage": "A",
+      "name": "기본 다잡기",
+      "role": "핵심 개념 정리 및 기본 계산 훈련"
+    },
+    {
+      "stage": "B",
+      "name": "유형 뽀개기",
+      "role": "유형별 개념 요약 + 대표 문제 + B0/B+ 단계별 문항 (본 분석 대상)"
+    },
+    {
+      "stage": "C",
+      "name": "응용 도전하기",
+      "role": "심화·서술형·사고력 문제"
+    }
+  ],
+  "page_pattern_in_scope": [
+    {
+      "page_id": "PAGE_055",
+      "side": "odd_recto",
+      "columns": 2,
+      "left_column_slots": [
+        "Problem B0 (207)",
+        "Problem B+ with Table & UI Card (208)"
+      ],
+      "right_column_slots": [
+        "Answer Reference Bar",
+        "Type Concept Box (유형 042)",
+        "Representative Problem B0 (209)",
+        "Problem B0 (210)"
+      ],
+      "footer": "Right-aligned Unit Title + 3-digit Page Number"
+    },
+    {
+      "page_id": "PAGE_056",
+      "side": "even_verso",
+      "columns": 2,
+      "left_column_slots": [
+        "Stage Header Badge (B 유형 뽀개기 (2))",
+        "Problem B0 (211)",
+        "Problem B+ (212)",
+        "Problem B+ (213)"
+      ],
+      "right_column_slots": [
+        "Type Concept Box (유형 043)",
+        "Representative Problem B0 Error-Fix (214)",
+        "Problem B0 Error-Fix + Answers (215)"
+      ],
+      "footer": "Left-aligned 3-digit Page Number"
+    }
+  ]
+}
